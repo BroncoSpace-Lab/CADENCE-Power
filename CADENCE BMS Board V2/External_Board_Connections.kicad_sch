@@ -4363,7 +4363,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 115.57) (xy 62.23 134.62)
+			(xy 62.23 115.57) (xy 62.23 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4523,16 +4523,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 134.62) (xy 59.69 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20ffb60a-5d3a-4523-8f48-af614cce444c")
-	)
-	(wire
-		(pts
 			(xy 237.49 59.69) (xy 247.65 59.69)
 		)
 		(stroke
@@ -4550,6 +4540,16 @@
 			(type default)
 		)
 		(uuid "262058e0-0cdc-4649-b28d-2800a6fe20a2")
+	)
+	(wire
+		(pts
+			(xy 73.66 130.81) (xy 73.66 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26980f4d-480c-4cac-9596-d5ca0b0f9d77")
 	)
 	(wire
 		(pts
@@ -5560,16 +5560,6 @@
 			(type default)
 		)
 		(uuid "d1156ae3-75fd-4de6-873d-76751e968071")
-	)
-	(wire
-		(pts
-			(xy 74.93 115.57) (xy 74.93 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1217e83-e7ae-43b7-a7e8-b5b85eaf9bb8")
 	)
 	(wire
 		(pts
@@ -9020,6 +9010,30 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape input)
+		(at 73.66 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a259ca5-1f15-4849-95df-c4f2543da308")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.5157 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "VBUS"
 		(shape input)
 		(at 154.94 212.09 90)
@@ -9358,7 +9372,7 @@
 	)
 	(global_label "Solar1-"
 		(shape input)
-		(at 74.93 115.57 0)
+		(at 73.66 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9368,7 +9382,7 @@
 		)
 		(uuid "3c8b9a12-d004-4a49-9b4e-7230c352ba6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.656 115.57 0)
+			(at 84.386 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9454,7 +9468,7 @@
 	)
 	(global_label "Solar2-"
 		(shape input)
-		(at 74.93 119.38 0)
+		(at 73.66 123.19 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9464,7 +9478,7 @@
 		)
 		(uuid "504e022b-29f7-403c-ac83-4a8d84e1b446")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.656 119.38 0)
+			(at 84.386 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9473,6 +9487,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "Inhibit_RTN"
+		(shape input)
+		(at 364.49 179.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a2f6416-5f8d-4959-8f32-ef0b577940ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 350.982 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -9526,7 +9564,7 @@
 	)
 	(global_label "Solar4-"
 		(shape input)
-		(at 74.93 127 0)
+		(at 73.66 115.57 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9536,7 +9574,7 @@
 		)
 		(uuid "608d24ea-3bfb-4530-bb7f-0dbdc97408a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.656 127 0)
+			(at 84.386 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10030,7 +10068,7 @@
 	)
 	(global_label "Solar Power"
 		(shape input)
-		(at 59.69 134.62 180)
+		(at 62.23 130.81 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10040,7 +10078,7 @@
 		)
 		(uuid "b5bce760-f9ff-49bc-8cdc-ff62da869f59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.154 134.62 0)
+			(at 47.694 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10246,7 +10284,7 @@
 	)
 	(global_label "Solar3-"
 		(shape input)
-		(at 74.93 123.19 0)
+		(at 73.66 119.38 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10256,7 +10294,7 @@
 		)
 		(uuid "ecf84619-cd6c-4b67-9d4a-2df69e7102fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.656 123.19 0)
+			(at 84.386 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14559,83 +14597,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 74.93 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9afa88f0-3080-467b-8cff-eba61f9f1ae3")
-		(property "Reference" "#PWR048"
-			(at 74.93 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 74.676 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e48fa32a-b51d-4bbd-868f-bad2124ad134")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 383.54 127 0)
 		(unit 1)
@@ -16826,84 +16787,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
 					(reference "R54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 364.49 179.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e97eb299-07a3-45da-b566-4a3ca6f9a049")
-		(property "Reference" "#PWR076"
-			(at 364.49 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 364.49 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 364.49 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 364.49 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 364.49 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "911435ec-3bad-40f0-bcd7-25511d900d28")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
-					(reference "#PWR076")
 					(unit 1)
 				)
 			)

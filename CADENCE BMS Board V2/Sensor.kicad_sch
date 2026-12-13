@@ -830,7 +830,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BMS_Components_JLC:G15N06K"
+		(symbol "BMS_Components_JLC:HSS3008"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -846,7 +846,7 @@
 					)
 				)
 			)
-			(property "Value" "G15N06K"
+			(property "Value" "HSS3008"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -856,7 +856,7 @@
 					)
 				)
 			)
-			(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
+			(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -867,7 +867,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -889,7 +889,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "GOFORD(谷峰)"
+			(property "Manufacturer" "HUASHUO(华朔)"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -900,7 +900,7 @@
 					)
 				)
 			)
-			(property "MPN" "G15N06K"
+			(property "MPN" "HSS3008"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -911,7 +911,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C3038563"
+			(property "LCSC Part" "C51025825"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -922,10 +922,10 @@
 					)
 				)
 			)
-			(symbol "G15N06K_0_1"
+			(symbol "HSS3008_0_1"
 				(polyline
 					(pts
-						(xy -2.54 0) (xy -0.51 0)
+						(xy -1.78 2.29) (xy -1.78 -2.29)
 					)
 					(stroke
 						(width 0)
@@ -937,7 +937,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.51 2.29) (xy -0.51 -2.29)
+						(xy -1.27 2.29) (xy -1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -949,7 +949,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.29) (xy 0 1.27)
+						(xy -1.27 1.78) (xy 1.27 1.78) (xy 1.27 2.54) (xy 3.81 2.54) (xy 3.81 0.51)
 					)
 					(stroke
 						(width 0)
@@ -961,19 +961,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0 0)
+						(xy -1.27 0) (xy 0.25 -0.51) (xy 0.25 0.51) (xy -1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -985,7 +973,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 2.54 0) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -2.54) (xy 5.08 0)
+						(xy -1.27 0) (xy 1.27 0) (xy 1.27 -2.54) (xy 3.81 -2.54) (xy 3.81 -0.76)
 					)
 					(stroke
 						(width 0)
@@ -997,7 +985,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.51) (xy 0 0.51)
+						(xy -1.27 -0.51) (xy -1.27 0.51)
 					)
 					(stroke
 						(width 0)
@@ -1009,7 +997,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.29) (xy 0 -1.27)
+						(xy -1.27 -2.29) (xy -1.27 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -1021,7 +1009,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -1.78) (xy 0 -1.78)
+						(xy 1.27 -1.78) (xy -1.27 -1.78)
 					)
 					(stroke
 						(width 0)
@@ -1033,7 +1021,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+						(xy 3.81 0.51) (xy 3.05 -0.76) (xy 4.57 -0.76) (xy 3.81 0.51)
 					)
 					(stroke
 						(width 0)
@@ -1045,7 +1033,7 @@
 				)
 				(polyline
 					(pts
-						(xy 6.1 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+						(xy 4.83 0.51) (xy 4.32 0.51) (xy 3.3 0.51) (xy 2.79 0.51)
 					)
 					(stroke
 						(width 0)
@@ -1056,7 +1044,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -5.08 0 0)
+					(at -3.81 0 0)
 					(length 2.54)
 					(name "G"
 						(effects
@@ -1074,9 +1062,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 2.54 5.08 270)
+					(at 1.27 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1092,9 +1080,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 2.54 -5.08 90)
+					(at 1.27 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5453,7 +5441,7 @@
 	)
 	(text "Rvmp"
 		(exclude_from_sim no)
-		(at 337.185 141.605 90)
+		(at 334.264 135.89 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -5577,7 +5565,7 @@
 		)
 		(uuid "47d31ac9-c39c-446f-938f-77e32d1c9138")
 	)
-	(text "Balance resitor current: I = V/R\n(3.6V)/(100ohms) = 36mA\nPower Rating for Resistor is:\n(3.6V)*(36mA) = 130 mW"
+	(text "Balance resitor current: I = V/R\n(4.17V-.1V)/(330 ohms) = 12.3mA\nPower Rating for Resistor is:\n(4.07V)*(12.3mA) = 50.20 mW"
 		(exclude_from_sim no)
 		(at 488.442 55.118 0)
 		(effects
@@ -5641,10 +5629,10 @@
 	)
 	(text "Rdrain"
 		(exclude_from_sim no)
-		(at 335.28 80.01 0)
+		(at 334.518 78.74 0)
 		(effects
 			(font
-				(size 0.508 0.508)
+				(size 0.762 0.762)
 			)
 		)
 		(uuid "6dcdc537-2e61-4cf6-b036-7c394a927434")
@@ -5713,7 +5701,7 @@
 	)
 	(text "Rsens = .2V/(Overcurrent value we want)"
 		(exclude_from_sim no)
-		(at 462.534 179.324 0)
+		(at 630.428 78.486 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5733,7 +5721,7 @@
 	)
 	(text "Power rating = (Current)^2 * Rsens"
 		(exclude_from_sim no)
-		(at 459.74 189.992 0)
+		(at 625.856 85.852 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5774,7 +5762,7 @@
 	)
 	(text "(4)"
 		(exclude_from_sim no)
-		(at 440.182 179.07 0)
+		(at 608.076 78.232 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5815,7 +5803,7 @@
 	)
 	(text "Rsens = ((.2V)/(4A))*1000) = 50 m(ohm)\n"
 		(exclude_from_sim no)
-		(at 462.026 182.626 0)
+		(at 629.92 81.788 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5835,7 +5823,7 @@
 	)
 	(text "Following NASA guidelines we multiply peak current by 1.5 to get our OC.\nSo we get (2.698A)*(1.5) = 4.047"
 		(exclude_from_sim no)
-		(at 463.296 170.688 0)
+		(at 631.19 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5855,7 +5843,7 @@
 	)
 	(text "We need a resistor that is at least rated for 2W to be safe"
 		(exclude_from_sim no)
-		(at 463.296 198.12 0)
+		(at 629.666 92.456 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5971,7 +5959,7 @@
 	)
 	(text "Power Rating = (4A)^2* .050 = .8 W\n"
 		(exclude_from_sim no)
-		(at 462.28 194.31 0)
+		(at 626.872 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6101,6 +6089,18 @@
 		(uuid "18216404-7e54-48e8-bd77-3da86006da23")
 	)
 	(junction
+		(at 486.41 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a47c6ac-e0bd-4b7a-aef3-95ac69790478")
+	)
+	(junction
+		(at 367.03 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ac7c48e-598a-4c51-9033-7afd76552798")
+	)
+	(junction
 		(at 186.69 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6111,6 +6111,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "293945b7-f77e-4f90-8ccf-3f8f96f1b121")
+	)
+	(junction
+		(at 480.06 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a999841-f90c-415c-b1c6-6b1c3fe8a4c8")
 	)
 	(junction
 		(at 161.29 293.37)
@@ -6161,6 +6167,12 @@
 		(uuid "404c66af-0772-4552-8ad1-72162780e0b9")
 	)
 	(junction
+		(at 367.03 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4717d0da-cd93-497f-bc9d-af7273cd65c5")
+	)
+	(junction
 		(at 186.69 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6191,12 +6203,6 @@
 		(uuid "53257180-d98d-4812-a27c-60720090ef51")
 	)
 	(junction
-		(at 480.06 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b6a5bb0-4eb1-4b4d-b4bf-eea11a9dde4b")
-	)
-	(junction
 		(at 66.04 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6207,12 +6213,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e4ee8b1-d5c5-4b26-8d08-725559f10ecf")
-	)
-	(junction
-		(at 367.03 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "649ba038-a5ae-4d63-9426-78d6e3eb8b31")
 	)
 	(junction
 		(at 459.74 102.87)
@@ -6263,12 +6263,6 @@
 		(uuid "99c8d45a-7656-4102-ba0a-c38f65a67744")
 	)
 	(junction
-		(at 367.03 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0055257-79df-456b-b190-47f430afdda0")
-	)
-	(junction
 		(at 459.74 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6285,12 +6279,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae9ec756-e7d7-4947-9fc7-3ea95ea33df9")
-	)
-	(junction
-		(at 488.95 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4ec64d1-3a07-4bc1-888c-9c7f52234189")
 	)
 	(junction
 		(at 180.34 153.67)
@@ -6317,6 +6305,12 @@
 		(uuid "bbd0afb2-6ef5-41bd-856e-58207581c0c0")
 	)
 	(junction
+		(at 236.22 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd80ee7c-78f5-4a4a-9c10-a7f434dc78ae")
+	)
+	(junction
 		(at 66.04 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6335,6 +6329,12 @@
 		(uuid "c57911c9-faed-40c7-b465-dc69471669e1")
 	)
 	(junction
+		(at 486.41 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9e0a988-89f2-49c4-bd59-640a0c7f11a2")
+	)
+	(junction
 		(at 86.36 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6347,12 +6347,6 @@
 		(uuid "d0d4c48a-2ea1-4fb7-8b66-86b690691ac9")
 	)
 	(junction
-		(at 429.26 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2d45779-0dca-4f9a-a23e-9b60cdd85ee9")
-	)
-	(junction
 		(at 367.03 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6363,18 +6357,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dfc4ff40-aa71-4c63-85f1-a5f98d7fefac")
-	)
-	(junction
-		(at 236.22 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec498702-0bc0-418d-afa8-2700ce60be74")
-	)
-	(junction
-		(at 486.41 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed824da9-8f06-457f-bde5-2bca7aa08a68")
 	)
 	(junction
 		(at 459.74 91.44)
@@ -6510,6 +6492,16 @@
 		)
 		(uuid "07b321b1-4260-4d7f-99c6-ba93fdf2b72d")
 	)
+	(wire
+		(pts
+			(xy 486.41 104.14) (xy 502.92 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca92e83-1015-4d1c-83a2-684b56ce2fbd")
+	)
 	(polyline
 		(pts
 			(xy 9.144 203.2) (xy 14.986 202.946)
@@ -6622,23 +6614,13 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 134.62) (xy 346.71 137.16)
+			(xy 431.8 99.06) (xy 427.99 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b37e982-4835-4d68-a62f-d2865175375e")
-	)
-	(wire
-		(pts
-			(xy 495.3 93.98) (xy 488.95 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dac83f9-946b-424d-9f58-d2e0d31d46a9")
+		(uuid "18d4eb44-e19e-4b30-991a-d3f5cb236be2")
 	)
 	(wire
 		(pts
@@ -6712,13 +6694,13 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 80.01) (xy 374.65 80.01)
+			(xy 486.41 90.17) (xy 502.92 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2904c393-42a1-402c-9548-fec2b832a7bf")
+		(uuid "27ba426d-626c-4534-a22f-3dbffbff076f")
 	)
 	(wire
 		(pts
@@ -6802,6 +6784,16 @@
 	)
 	(wire
 		(pts
+			(xy 334.01 130.81) (xy 337.82 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "373a5c6f-97e3-4087-9148-3e7cd5efa3dc")
+	)
+	(wire
+		(pts
 			(xy 40.64 41.91) (xy 40.64 55.88)
 		)
 		(stroke
@@ -6879,6 +6871,16 @@
 			(type default)
 		)
 		(uuid "415d1ded-5c14-4587-ae92-bda5814e9ddb")
+	)
+	(wire
+		(pts
+			(xy 391.16 93.98) (xy 397.51 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41741684-6794-4052-b87a-55d8b77de99c")
 	)
 	(wire
 		(pts
@@ -7022,6 +7024,16 @@
 	)
 	(wire
 		(pts
+			(xy 471.17 110.49) (xy 474.98 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed1cb80-a563-434a-ab26-290d2052e391")
+	)
+	(wire
+		(pts
 			(xy 433.07 74.93) (xy 433.07 78.74)
 		)
 		(stroke
@@ -7049,6 +7061,16 @@
 			(type default)
 		)
 		(uuid "52fd997e-4932-43aa-98b0-534144a2067e")
+	)
+	(wire
+		(pts
+			(xy 481.33 85.09) (xy 477.52 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567a8cb8-9510-44a9-b533-34b7e13a385b")
 	)
 	(wire
 		(pts
@@ -7132,13 +7154,13 @@
 	)
 	(wire
 		(pts
-			(xy 482.6 104.14) (xy 488.95 104.14)
+			(xy 372.11 68.58) (xy 375.92 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ed77804-8e24-47cf-b8d6-415ec72c728e")
+		(uuid "5ea8c8ce-170a-46b5-9ceb-73dd65cb9818")
 	)
 	(wire
 		(pts
@@ -7179,6 +7201,16 @@
 			(type dash)
 		)
 		(uuid "63717704-ba3a-4e71-bfd3-acfb83c1e966")
+	)
+	(wire
+		(pts
+			(xy 391.16 91.44) (xy 397.51 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6458b972-b9d5-4eb1-80ab-b8fd6de667b6")
 	)
 	(wire
 		(pts
@@ -7242,16 +7274,6 @@
 	)
 	(wire
 		(pts
-			(xy 486.41 90.17) (xy 502.92 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6716fbfd-fa11-4726-b4c8-e7917a692b21")
-	)
-	(wire
-		(pts
 			(xy 459.74 102.87) (xy 463.55 102.87)
 		)
 		(stroke
@@ -7279,16 +7301,6 @@
 			(type default)
 		)
 		(uuid "6aabedc0-6660-4c4e-b760-24d45d1a1e90")
-	)
-	(wire
-		(pts
-			(xy 429.26 81.28) (xy 429.26 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bd4be33-4f9c-41e8-8366-b40c01a3aef0")
 	)
 	(wire
 		(pts
@@ -7332,7 +7344,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 76.2) (xy 241.3 76.2)
+			(xy 236.22 76.2) (xy 246.38 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7352,7 +7364,7 @@
 	)
 	(wire
 		(pts
-			(xy 488.95 104.14) (xy 502.92 104.14)
+			(xy 482.6 104.14) (xy 486.41 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7399,6 +7411,16 @@
 			(type default)
 		)
 		(uuid "755fb4be-406c-4262-bbfe-68fdb6469f3b")
+	)
+	(wire
+		(pts
+			(xy 372.11 80.01) (xy 383.54 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758834ee-dfcb-49aa-a812-515ad31ba866")
 	)
 	(wire
 		(pts
@@ -7452,6 +7474,16 @@
 	)
 	(wire
 		(pts
+			(xy 427.99 93.98) (xy 431.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d7e7370-6f3a-4b04-acd8-ed2390a44589")
+	)
+	(wire
+		(pts
 			(xy 367.03 58.42) (xy 367.03 63.5)
 		)
 		(stroke
@@ -7502,7 +7534,7 @@
 	)
 	(wire
 		(pts
-			(xy 429.26 83.82) (xy 427.99 83.82)
+			(xy 427.99 83.82) (xy 433.07 83.82)
 		)
 		(stroke
 			(width 0)
@@ -7552,16 +7584,6 @@
 	)
 	(wire
 		(pts
-			(xy 433.07 83.82) (xy 429.26 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8922fb35-919a-4adf-842f-34d920ee5640")
-	)
-	(wire
-		(pts
 			(xy 504.19 77.47) (xy 504.19 78.74)
 		)
 		(stroke
@@ -7589,16 +7611,6 @@
 			(type default)
 		)
 		(uuid "8e09c4da-ef04-4e83-9317-bc45222d34ea")
-	)
-	(wire
-		(pts
-			(xy 480.06 115.57) (xy 504.19 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e6e8949-3b3f-41d1-ad89-57316613480d")
 	)
 	(wire
 		(pts
@@ -7702,6 +7714,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 140.97) (xy 337.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c24bf05-25e7-43da-821d-11a9aee51b5b")
+	)
+	(wire
+		(pts
 			(xy 186.69 57.15) (xy 186.69 54.61)
 		)
 		(stroke
@@ -7732,7 +7754,7 @@
 	)
 	(wire
 		(pts
-			(xy 486.41 90.17) (xy 482.6 90.17)
+			(xy 482.6 90.17) (xy 486.41 90.17)
 		)
 		(stroke
 			(width 0)
@@ -7822,6 +7844,16 @@
 	)
 	(wire
 		(pts
+			(xy 477.52 99.06) (xy 481.33 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acbed01b-21bb-4d2a-ab6a-06e6f1ec517d")
+	)
+	(wire
+		(pts
 			(xy 447.04 82.55) (xy 447.04 71.12)
 		)
 		(stroke
@@ -7839,6 +7871,16 @@
 			(type default)
 		)
 		(uuid "ad3409bd-02f8-430f-b9ef-7eceb62d2960")
+	)
+	(wire
+		(pts
+			(xy 337.82 130.81) (xy 337.82 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae5de8fd-90aa-41ea-96c9-02e4aea682f5")
 	)
 	(wire
 		(pts
@@ -7892,16 +7934,6 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 68.58) (xy 375.92 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b5de84-4bbb-4080-bcef-ee76bf746734")
-	)
-	(wire
-		(pts
 			(xy 195.58 57.15) (xy 195.58 50.8)
 		)
 		(stroke
@@ -7939,6 +7971,16 @@
 			(type default)
 		)
 		(uuid "b523572b-1268-4caa-a71c-c3a748a9365b")
+	)
+	(wire
+		(pts
+			(xy 427.99 88.9) (xy 431.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b53cfda8-29ff-4bdd-a024-41513bf1634d")
 	)
 	(wire
 		(pts
@@ -7989,16 +8031,6 @@
 			(type default)
 		)
 		(uuid "bbaaa4fb-1424-4689-90a1-548e08909340")
-	)
-	(wire
-		(pts
-			(xy 331.47 134.62) (xy 334.01 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc01c464-c30c-4a45-a5e3-820a9114b4c6")
 	)
 	(wire
 		(pts
@@ -8192,16 +8224,6 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 134.62) (xy 346.71 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cca133e2-e777-45d0-b45f-b6297eb96288")
-	)
-	(wire
-		(pts
 			(xy 367.03 111.76) (xy 367.03 119.38)
 		)
 		(stroke
@@ -8362,13 +8384,13 @@
 	)
 	(wire
 		(pts
-			(xy 331.47 134.62) (xy 331.47 138.43)
+			(xy 342.9 91.44) (xy 349.25 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db5015ab-a73f-4ce3-8553-860a0fddee42")
+		(uuid "dc2900fa-4f5f-4082-a256-60ccad8b96e3")
 	)
 	(wire
 		(pts
@@ -8412,6 +8434,16 @@
 	)
 	(wire
 		(pts
+			(xy 392.43 111.76) (xy 397.51 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e4e0f0-0a85-4ab6-a2c0-74a914693865")
+	)
+	(wire
+		(pts
 			(xy 367.03 46.99) (xy 367.03 58.42)
 		)
 		(stroke
@@ -8439,6 +8471,16 @@
 			(type default)
 		)
 		(uuid "e8ab1e85-ae8c-4736-b62c-0f04b51ece6e")
+	)
+	(wire
+		(pts
+			(xy 480.06 115.57) (xy 504.19 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e970d223-1601-4873-8023-6f0e1f412675")
 	)
 	(wire
 		(pts
@@ -8589,6 +8631,16 @@
 			(type default)
 		)
 		(uuid "fb8aea08-d1f1-4b78-bc52-bbbcc009dea3")
+	)
+	(wire
+		(pts
+			(xy 486.41 93.98) (xy 495.3 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd43ed23-9baa-41ad-9458-a6e71559cc38")
 	)
 	(wire
 		(pts
@@ -18090,7 +18142,7 @@
 		)
 	)
 	(image
-		(at 514.096 265.176)
+		(at 509.016 264.541)
 		(uuid "ae87e406-74bf-4cb8-a6f3-ac2579ef7bd2")
 		(data "iVBORw0KGgoAAAANSUhEUgAABKwAAAFDCAYAAAAXjZa5AAAABHNCSVQICAgIfAhkiAAAIABJREFU"
 			"eJzs3WdYFFcXB/D/zFZ6UboKKrE3RFFjxd4NlmiUSKwxxmhiNEaNGF9L7EZNfy15Y+wlscXeYqKx"
@@ -28112,6 +28164,16 @@
 		)
 		(uuid "1f4b9dd7-cc21-4413-a21e-29538a08cc5f")
 	)
+	(label "VDD"
+		(at 429.26 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "216632b3-d3bc-4243-93b3-d453c68e8c4f")
+	)
 	(label "VEN"
 		(at 106.68 52.07 0)
 		(effects
@@ -28142,6 +28204,46 @@
 		)
 		(uuid "3d5fd51d-1e64-4242-8a3b-5bd608b995e0")
 	)
+	(label "CB2"
+		(at 431.8 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42ddf3bf-76d6-4276-8a78-be526a227683")
+	)
+	(label "CB3"
+		(at 471.17 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c81e52d-6db3-47ae-a402-e361f3c49a48")
+	)
+	(label "CB1"
+		(at 477.52 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54f4ef00-f020-4b4f-bc97-784a3d336c88")
+	)
+	(label "D_on"
+		(at 349.25 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5929aae8-6058-4619-801f-0da97e03127e")
+	)
 	(label "Battery +"
 		(at 48.26 55.88 0)
 		(effects
@@ -28161,6 +28263,16 @@
 			(justify left bottom)
 		)
 		(uuid "5cbc77ad-83cf-43e1-b481-d72720d14d8f")
+	)
+	(label "VDD"
+		(at 392.43 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5fc603a7-7fcb-4db5-b2cb-7ea3f101d8e8")
 	)
 	(label "P6"
 		(at 114.3 73.66 0)
@@ -28201,6 +28313,16 @@
 			(justify left bottom)
 		)
 		(uuid "7f02ed20-069b-4cc1-b95f-cdafb1dbada1")
+	)
+	(label "D_on"
+		(at 391.16 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80ff2ced-0797-45f6-9a55-9bc5ce2040a0")
 	)
 	(label "SRN"
 		(at 168.91 76.2 0)
@@ -28282,6 +28404,16 @@
 		)
 		(uuid "bdaaa321-aabf-4739-ad27-7d6824ad501e")
 	)
+	(label "CB1"
+		(at 431.8 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c306b07c-6e67-4713-864c-04f72af1a6fb")
+	)
 	(label "Voltage Divider EN"
 		(at 73.66 41.91 0)
 		(effects
@@ -28292,29 +28424,45 @@
 		)
 		(uuid "d7d370a3-189b-4173-8430-d967f8a5ad93")
 	)
-	(global_label "CB1"
-		(shape input)
-		(at 478.79 85.09 180)
-		(fields_autoplaced yes)
+	(label "VMP"
+		(at 391.16 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "07c05ecc-3d48-4f41-9d18-225701c22978")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 472.0553 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+		(uuid "dab096d4-0d68-4e66-81b5-ea217eab6270")
+	)
+	(label "VMP"
+		(at 334.01 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
+		(uuid "e3189695-a85d-4dec-9b41-345695c7e950")
+	)
+	(label "CB3"
+		(at 431.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7d7c17e-12e1-4938-bdee-dfbdbf4c406b")
+	)
+	(label "CB2"
+		(at 477.52 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f18f4160-4f1d-4afd-ac58-895098f4d1bd")
 	)
 	(global_label "UNREG"
 		(shape input)
@@ -28329,30 +28477,6 @@
 		(uuid "085d5a8b-5a9f-4188-ba02-1e7b58586391")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 442.4052 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CB2"
-		(shape output)
-		(at 427.99 93.98 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "127c6c33-a12b-47a0-a6c9-752be4cd7bfa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 434.7247 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28484,78 +28608,6 @@
 			)
 		)
 	)
-	(global_label "VDD"
-		(shape output)
-		(at 397.51 111.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "39d6bcea-84ac-4007-a110-4340a4b166a1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 390.8962 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VDD"
-		(shape input)
-		(at 429.26 81.28 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6722f212-c6a9-436d-bc4d-516b785ed4f6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 429.26 74.6662 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CB3"
-		(shape input)
-		(at 472.44 110.49 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "67c97666-602a-4182-9cf3-d816179becda")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 465.7053 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Cell 3-"
 		(shape input)
 		(at 367.03 127 180)
@@ -28577,54 +28629,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "DRAIN"
-		(shape input)
-		(at 345.44 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "882e9496-6d5d-4537-845d-8be549a2f74b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 353.9891 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Cell 3-"
-		(shape input)
-		(at 241.3 76.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8d8936f2-8259-4acb-8427-b69f4ccbbbe4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.7237 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -28676,30 +28680,6 @@
 			)
 		)
 	)
-	(global_label "CB3"
-		(shape output)
-		(at 427.99 99.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a91f099c-9e9a-47fe-b1f9-46d970e1e6a0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 434.7247 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "Cell 3-"
 		(shape input)
 		(at 397.51 104.14 180)
@@ -28713,30 +28693,6 @@
 		(uuid "abb11697-816e-49a2-a2f5-11237ff61586")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 387.0863 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CB2"
-		(shape input)
-		(at 481.33 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ae1a35a8-187e-4b09-9c20-baf860608c18")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 474.5953 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28769,54 +28725,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "Inhibit_GND"
-		(shape input)
-		(at 241.3 83.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b6d7eeae-f665-4814-9426-6f3f4f3624a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.1104 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VMP"
-		(shape output)
-		(at 397.51 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "beb92152-7f91-47fb-86cb-22f9749b193e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 390.7148 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -28916,33 +28824,9 @@
 			)
 		)
 	)
-	(global_label "DRAIN"
-		(shape output)
-		(at 397.51 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e2506530-ccb7-4dc1-a5b2-54c102f8b32f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 388.9609 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CB1"
-		(shape output)
-		(at 427.99 88.9 0)
+	(global_label "Inhibit_RTN"
+		(shape input)
+		(at 241.3 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -28950,9 +28834,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e28248dd-5825-4765-83b4-69f14c2b0ea4")
+		(uuid "e26aa28d-def0-47c0-a4e6-40491c77c6a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 434.7247 88.9 0)
+			(at 254.808 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28985,30 +28869,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "VMP"
-		(shape input)
-		(at 331.47 138.43 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f5faec7c-8f3e-469b-823f-318f5fd62f14")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 331.47 145.2252 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -29092,7 +28952,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 346.71 137.16 0)
+		(at 337.82 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29103,7 +28963,7 @@
 		(fields_autoplaced yes)
 		(uuid "08389acc-0039-4934-9ece-9c0c6054677e")
 		(property "Reference" "#PWR055"
-			(at 346.71 143.51 0)
+			(at 337.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29114,17 +28974,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 346.71 142.24 0)
+			(at 340.36 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 346.71 137.16 0)
+			(at 337.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29135,7 +28996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 346.71 137.16 0)
+			(at 337.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29146,7 +29007,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 346.71 137.16 0)
+			(at 337.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29301,7 +29162,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "330"
 			(at 499.11 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30006,6 +29867,123 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 368.3 68.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ba8881a-5eb1-42bf-acef-64c5ac1b39ce")
+		(property "Reference" "Q17"
+			(at 361.95 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSS3008"
+			(at 361.95 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 368.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 368.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 368.3 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSS3008"
+			(at 368.3 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C51025825"
+			(at 368.3 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8374874-7d03-40ee-aad9-7127e1c2902e")
+		)
+		(pin "3"
+			(uuid "0013775b-7a17-43a7-af4c-50ed1579d0bf")
+		)
+		(pin "2"
+			(uuid "9d9180dd-0b97-4aa1-949c-536ef3d69df0")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q17")
 					(unit 1)
 				)
 			)
@@ -31311,7 +31289,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 337.82 134.62 90)
+		(at 337.82 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31321,7 +31299,7 @@
 		(dnp no)
 		(uuid "3ed0f0d7-a311-423b-a1c3-0d40b846ca9a")
 		(property "Reference" "R39"
-			(at 339.344 131.064 0)
+			(at 341.376 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31331,7 +31309,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 336.804 131.064 0)
+			(at 341.376 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31341,7 +31319,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 337.82 136.398 90)
+			(at 336.042 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31352,7 +31330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 134.62 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31363,7 +31341,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 337.82 134.62 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31374,7 +31352,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 337.82 134.62 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31385,7 +31363,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 337.82 134.62 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31396,7 +31374,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 337.82 134.62 0)
+			(at 337.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32451,7 +32429,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "330"
 			(at 499.11 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33005,6 +32983,124 @@
 		)
 	)
 	(symbol
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 478.79 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72270295-b65b-4bbf-95bc-5956b874ac75")
+		(property "Reference" "Q14"
+			(at 485.14 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSS3008"
+			(at 485.14 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 478.79 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 478.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 478.79 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 478.79 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSS3008"
+			(at 478.79 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C51025825"
+			(at 478.79 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c34336e-e5a3-415b-964d-bb676fdf93f4")
+		)
+		(pin "3"
+			(uuid "c2afcd7a-5248-438a-a744-9333a3362176")
+		)
+		(pin "2"
+			(uuid "da951f23-e9cf-4d24-a312-a4e1210819d2")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 87.63 72.39 0)
 		(unit 1)
@@ -33533,123 +33629,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 486.41 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "820f800b-1e1a-4eb8-b14a-1f1ec03e0a0a")
-		(property "Reference" "Q11"
-			(at 494.03 100.3301 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G15N06K"
-			(at 494.03 97.7901 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 486.41 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 486.41 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 486.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 486.41 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "G15N06K"
-			(at 486.41 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3038563"
-			(at 486.41 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "46284a9d-fd54-4247-b73e-8ba698588b26")
-		)
-		(pin "1"
-			(uuid "8cf4bf6f-c6eb-41d5-aab7-f5bee96017d7")
-		)
-		(pin "2"
-			(uuid "cb8c1fe7-279b-4195-83d5-865829bfa065")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 127 96.52 90)
 		(unit 1)
@@ -34074,123 +34053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 477.52 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ae89563-1b20-4d8b-aac8-2de41721f888")
-		(property "Reference" "Q9"
-			(at 485.14 111.7601 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G15N06K"
-			(at 485.14 109.2201 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 477.52 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 477.52 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 477.52 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 477.52 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "G15N06K"
-			(at 477.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3038563"
-			(at 477.52 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "d0958c63-bf08-4b7d-a83f-4fd4db198fe5")
-		)
-		(pin "1"
-			(uuid "7ce7f792-4cde-43bc-a4d6-f47ef7748421")
-		)
-		(pin "2"
-			(uuid "f238cdd4-360a-44e2-837e-f62875ab11dc")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 168.91 269.24 180)
 		(unit 1)
@@ -34581,6 +34443,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8edfd87e-9da5-4016-afc5-13b8792d0452")
+		(property "Reference" "#PWR043"
+			(at 246.38 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b72debbf-a7bb-428b-9eaa-f0ef469c8868")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 199.39 91.44 180)
 		(unit 1)
@@ -34916,6 +34856,124 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 339.09 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9af0d396-fff1-444f-a8f9-d9b8e583f31d")
+		(property "Reference" "Q15"
+			(at 332.74 92.7101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSS3008"
+			(at 332.74 90.1701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 339.09 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 339.09 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 339.09 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 339.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSS3008"
+			(at 339.09 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C51025825"
+			(at 339.09 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39609125-d91c-4718-abbf-af5c5b1393c6")
+		)
+		(pin "3"
+			(uuid "d33c1dbe-3261-4591-a348-12508bcedaaa")
+		)
+		(pin "2"
+			(uuid "4f85271b-b563-41ad-973e-9767b5bff828")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q15")
 					(unit 1)
 				)
 			)
@@ -36918,124 +36976,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 340.36 91.44 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bcd9ff1d-d562-42aa-b27d-24cc6aa99af4")
-		(property "Reference" "Q6"
-			(at 332.74 92.7101 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G15N06K"
-			(at 332.74 90.1701 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 340.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 340.36 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 340.36 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 340.36 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "G15N06K"
-			(at 340.36 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3038563"
-			(at 340.36 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "dc194f8f-ebf9-4e29-88ae-18d383f36b80")
-		)
-		(pin "1"
-			(uuid "56107de3-2524-412b-a678-52f6fd6e8c0c")
-		)
-		(pin "2"
-			(uuid "0cd75219-4f21-43d1-a359-54fe024a35a1")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 105.41 64.77 0)
 		(unit 1)
@@ -37335,124 +37275,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 369.57 80.01 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c20c6f2e-529d-4fd5-80ed-add1ca249456")
-		(property "Reference" "Q8"
-			(at 361.95 81.2801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G15N06K"
-			(at 361.95 78.7401 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 369.57 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 369.57 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 369.57 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 369.57 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "G15N06K"
-			(at 369.57 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3038563"
-			(at 369.57 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e01dd3da-240d-4b11-a2ca-306df551b3b9")
-		)
-		(pin "1"
-			(uuid "5560e0e4-216c-485b-b8ab-026b48481518")
-		)
-		(pin "2"
-			(uuid "751a8cfa-e7d7-4d84-931a-13cc6034fe32")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q8")
 					(unit 1)
 				)
 			)
@@ -38710,7 +38532,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "330"
 			(at 499.11 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38802,8 +38624,8 @@
 		)
 	)
 	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 369.57 68.58 180)
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 485.14 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38811,9 +38633,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f124d4f7-f556-45e5-86de-bf39eb49d951")
-		(property "Reference" "Q7"
-			(at 361.95 67.3099 0)
+		(fields_autoplaced yes)
+		(uuid "f3eca5f5-7a5c-4660-ab4f-df2d66b17521")
+		(property "Reference" "Q13"
+			(at 491.49 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38823,8 +38646,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "G15N06K"
-			(at 361.95 69.8499 0)
+		(property "Value" "HSS3008"
+			(at 491.49 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38834,8 +38657,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 369.57 55.88 0)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 485.14 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38845,8 +38668,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 369.57 53.34 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 485.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38857,7 +38680,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 369.57 68.58 0)
+			(at 485.14 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38867,8 +38690,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 369.57 50.8 0)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 485.14 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38878,8 +38701,8 @@
 				)
 			)
 		)
-		(property "MPN" "G15N06K"
-			(at 369.57 48.26 0)
+		(property "MPN" "HSS3008"
+			(at 485.14 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38889,8 +38712,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3038563"
-			(at 369.57 45.72 0)
+		(property "LCSC Part" "C51025825"
+			(at 485.14 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38899,137 +38722,20 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "5c0ef291-65b5-4bd8-832c-32187e440dc0")
 		)
 		(pin "1"
-			(uuid "7ccc2092-c575-47a4-b516-5b75eae0366c")
+			(uuid "77c337aa-a97a-4ae6-bbc7-c8cb385e94e0")
+		)
+		(pin "3"
+			(uuid "1143dcb0-dd56-415f-9e6f-d6c26d6c5712")
 		)
 		(pin "2"
-			(uuid "1a3bc0a5-91a3-42d7-9ca9-85dab7e4c1c5")
+			(uuid "1dc80086-f8bd-4c00-88ea-ac4cb3104df7")
 		)
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:G15N06K")
-		(at 483.87 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f512affc-aafd-48a4-b30b-2f72ed5494d0")
-		(property "Reference" "Q10"
-			(at 491.49 86.3601 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G15N06K"
-			(at 491.49 83.8201 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:TO-252-2_L6.6-W6.2-P4.57-LS10.1-BR-CW"
-			(at 483.87 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3038563.pdf"
-			(at 483.87 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 483.87 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GOFORD(谷峰)"
-			(at 483.87 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "G15N06K"
-			(at 483.87 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3038563"
-			(at 483.87 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "f2ec1dd1-1fc0-4f26-acd9-6c130b0eb17e")
-		)
-		(pin "1"
-			(uuid "34a56b07-76b8-40fa-9812-6a73b9021003")
-		)
-		(pin "2"
-			(uuid "5ae01a26-8776-4546-9e41-ea0a88bd8d46")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q10")
+					(reference "Q13")
 					(unit 1)
 				)
 			)
@@ -39259,6 +38965,242 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 485.14 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc77b9c0-6516-4aa4-a024-838b218c454b")
+		(property "Reference" "Q12"
+			(at 491.49 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSS3008"
+			(at 491.49 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 485.14 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 485.14 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 485.14 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 485.14 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSS3008"
+			(at 485.14 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C51025825"
+			(at 485.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "914cacab-b3a6-4b21-ba27-3c153217b2e2")
+		)
+		(pin "3"
+			(uuid "07fb03d9-24da-42b9-9c12-35de6f2f13a5")
+		)
+		(pin "2"
+			(uuid "f396e962-1e32-4362-bb3a-f106ff1195d8")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BMS_Components_JLC:HSS3008")
+		(at 368.3 80.01 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe5b580d-24bb-42ac-b4f8-1ccba448b69b")
+		(property "Reference" "Q16"
+			(at 361.95 81.2801 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSS3008"
+			(at 361.95 78.7401 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+			(at 368.3 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
+			(at 368.3 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HUASHUO(华朔)"
+			(at 368.3 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSS3008"
+			(at 368.3 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C51025825"
+			(at 368.3 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50c3ae71-d683-4a04-9dda-e223b69e7520")
+		)
+		(pin "3"
+			(uuid "d05d1350-7490-4e21-a6ef-3da4d18476ac")
+		)
+		(pin "2"
+			(uuid "e028c473-c100-4007-ad8b-d51c5cdeb719")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q16")
 					(unit 1)
 				)
 			)
