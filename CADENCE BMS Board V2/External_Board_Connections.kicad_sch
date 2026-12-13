@@ -4583,6 +4583,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 200.66) (xy 104.14 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b6b8528-e3b1-4364-962b-498e338d818c")
+	)
+	(wire
+		(pts
 			(xy 182.88 90.17) (xy 182.88 91.44)
 		)
 		(stroke
@@ -9540,17 +9550,17 @@
 	)
 	(global_label "VBUS_EN"
 		(shape input)
-		(at 104.14 198.12 270)
+		(at 104.14 200.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "5f6ee80d-dc4f-401e-861d-66df849e6f22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.14 209.4509 90)
+			(at 115.4709 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9558,7 +9568,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)

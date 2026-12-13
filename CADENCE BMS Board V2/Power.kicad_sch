@@ -620,172 +620,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "D_Schottky_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D1"
-				(at 2.286 -5.334 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "STPS1045B-TR"
-				(at 1.016 -3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stps1045b.pdf"
-				(at 0.254 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "https://jlcpcb.com/partdetail/STMicroelectronics-STPS1045BTR/C86596"
-				(at 0.508 6.604 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -35107,7 +34941,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02a0a0ce-e5b5-46cf-8149-49551ba264e8")
-		(property "Reference" "C13"
+		(property "Reference" "C12"
 			(at 224.028 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35202,7 +35036,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C13")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -35220,7 +35054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03684d63-48fb-4a82-b23b-3933975df248")
-		(property "Reference" "L3"
+		(property "Reference" "L4"
 			(at 205.74 317.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35315,7 +35149,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "L3")
+					(reference "L4")
 					(unit 1)
 				)
 			)
@@ -35333,7 +35167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0410e4fe-cf35-424e-b260-0a4ac50a1d81")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 259.08 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -35393,7 +35227,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -35410,7 +35244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "049a75bd-e982-4577-a4fd-9ea868cb7a11")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR07"
 			(at 137.16 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -35470,7 +35304,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR010")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -35487,7 +35321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05989817-c768-476d-a20f-de5f2d29b422")
-		(property "Reference" "R9"
+		(property "Reference" "R4"
 			(at 162.814 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35551,7 +35385,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R9")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -35569,7 +35403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0774eef1-ae3a-4976-b07d-0d5b1e5c1be4")
-		(property "Reference" "C5"
+		(property "Reference" "C4"
 			(at 87.63 76.2062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35666,7 +35500,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C5")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -35684,7 +35518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "083b24f9-d463-461a-b13c-4b07b374c644")
-		(property "Reference" "TP4"
+		(property "Reference" "TP2"
 			(at 241.3 75.4379 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35778,7 +35612,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "TP4")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -35795,7 +35629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b403aeb-6385-4e50-96b0-2bafefb773be")
-		(property "Reference" "R1"
+		(property "Reference" "R15"
 			(at 95.25 307.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35890,7 +35724,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R1")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -35907,7 +35741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "100e94b6-393b-4809-a257-1c8ff793e19f")
-		(property "Reference" "R8"
+		(property "Reference" "R1"
 			(at 163.068 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35971,7 +35805,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R8")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -35988,7 +35822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11c5fdb9-7479-4904-8253-34d4196c96c9")
-		(property "Reference" "D5"
+		(property "Reference" "D21"
 			(at 251.968 359.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36094,7 +35928,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D5")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -36112,7 +35946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11ca1fa3-a314-4cff-bf17-3179b3680e03")
-		(property "Reference" "R13"
+		(property "Reference" "R18"
 			(at 247.65 349.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36209,7 +36043,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R13")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -36226,7 +36060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14126651-f5dd-4db6-8898-08f862a988ee")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR03"
 			(at 161.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -36286,7 +36120,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR013")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -36304,7 +36138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14268b41-347b-4925-9986-cc0f341801ac")
-		(property "Reference" "R19"
+		(property "Reference" "R10"
 			(at 241.3 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36401,120 +36235,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "D_Schottky_1")
-		(lib_id "Device:D_Schottky")
-		(at 209.55 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "15ef2586-ed13-40cc-bb06-644fd5290ad3")
-		(property "Reference" "D4"
-			(at 209.55 70.866 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "STPS1045B"
-			(at 208.788 72.644 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Schottky_diode_45V_10A:DPAK_STM"
-			(at 209.55 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stps1045b.pdf"
-			(at 209.804 70.866 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "https://jlcpcb.com/partdetail/STMicroelectronics-STPS1045BTR/C86596"
-			(at 210.058 68.326 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 209.55 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 209.55 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" ""
-			(at 209.55 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0833c3e7-093c-47a7-9af1-9072a858079c")
-		)
-		(pin "2"
-			(uuid "9facb50a-f471-4fee-81f0-a7cded21f2be")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D4")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -36531,7 +36252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16547ba7-3786-4137-9022-1c961d3f1acb")
-		(property "Reference" "C12"
+		(property "Reference" "C15"
 			(at 225.298 347.218 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36626,7 +36347,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C12")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -36644,7 +36365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17d18cb6-a0e6-439b-b516-80f817e3bcd0")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR015"
 			(at 231.14 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -36704,120 +36425,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "D_Schottky_1")
-		(lib_id "Device:D_Schottky")
-		(at 219.71 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bec3d21-93dd-42a6-b38c-fc0405870a50")
-		(property "Reference" "D6"
-			(at 219.456 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "STPS1045B"
-			(at 219.964 56.134 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Schottky_diode_45V_10A:DPAK_STM"
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stps1045b.pdf"
-			(at 219.964 54.356 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "https://jlcpcb.com/partdetail/STMicroelectronics-STPS1045BTR/C86596"
-			(at 220.218 51.816 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" ""
-			(at 219.71 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "435f31ff-2f26-40cd-bfe2-18065fdee3d3")
-		)
-		(pin "2"
-			(uuid "74b74105-3b08-43b9-8386-76e959a61057")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D6")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -36834,7 +36442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f7a2ea7-0f5f-4d8f-8223-90d9e2f42ea3")
-		(property "Reference" "R15"
+		(property "Reference" "R11"
 			(at 220.726 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36929,7 +36537,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R15")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -36947,7 +36555,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21cd09bc-c2a2-41e4-8370-b49899301951")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 168.91 300.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37123,7 +36731,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -37221,7 +36829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "253a4bb1-e3da-4e90-810b-b6453b1f2c1b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR011"
 			(at 68.58 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -37281,7 +36889,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR02")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -37299,7 +36907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2607d1cf-6dc0-4ac6-9782-216a3bc3e91b")
-		(property "Reference" "TP3"
+		(property "Reference" "TP4"
 			(at 226.06 315.4679 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37393,7 +37001,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "TP3")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -37411,7 +37019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27931b5d-a356-4888-a4ba-133a6409bdc1")
-		(property "Reference" "D21"
+		(property "Reference" "D20"
 			(at 105.7275 228.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37473,7 +37081,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D21")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -37490,7 +37098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ccbed45-1c71-4926-b897-6742f3c25149")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 96.52 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37585,7 +37193,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -37602,7 +37210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e72b02c-70cd-44c5-b047-8e4d6e2a7bbd")
-		(property "Reference" "R10"
+		(property "Reference" "R17"
 			(at 205.74 346.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37699,7 +37307,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R10")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -37872,7 +37480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33b0f678-c111-4185-bbe0-9bb0e7a1dea7")
-		(property "Reference" "R7"
+		(property "Reference" "R5"
 			(at 142.24 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37969,7 +37577,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R7")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -37986,7 +37594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3497ebdd-f3da-4df2-84bb-10e3aa1c5fc3")
-		(property "Reference" "TP1"
+		(property "Reference" "TP3"
 			(at 62.484 307.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38080,7 +37688,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "TP1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -38098,7 +37706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a98f7b1-c392-4b3d-af29-ba0c268667ff")
-		(property "Reference" "C9"
+		(property "Reference" "C1"
 			(at 134.874 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38195,7 +37803,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C9")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -38212,7 +37820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b412959-fdcc-41b9-8041-9a4adb55c907")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR020"
 			(at 218.44 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -38272,7 +37880,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR016")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -38595,7 +38203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "436b9724-5c99-40bc-b9f4-2b6f1f45365a")
-		(property "Reference" "D7"
+		(property "Reference" "D5"
 			(at 219.71 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38690,7 +38298,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D7")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -38708,7 +38316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b46ffc2-886f-4536-8913-436be8423bf3")
-		(property "Reference" "C15"
+		(property "Reference" "C6"
 			(at 231.14 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38805,7 +38413,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C15")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -38822,7 +38430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ba4210d-53c1-4747-a5b4-afd2f4be1e9e")
-		(property "Reference" "R11"
+		(property "Reference" "R19"
 			(at 216.916 355.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38919,7 +38527,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R11")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -38936,7 +38544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c112ee7-016a-4e43-bba3-52c914ad4080")
-		(property "Reference" "C14"
+		(property "Reference" "C2"
 			(at 204.47 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39033,7 +38641,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C14")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -39051,7 +38659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e0d804c-f97a-447c-b3ab-6269593a3826")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR012"
 			(at 248.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -39111,7 +38719,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR025")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -39128,7 +38736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5470a22b-ec59-4412-8c30-59017c897c2b")
-		(property "Reference" "C6"
+		(property "Reference" "C13"
 			(at 121.158 337.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39223,7 +38831,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C6")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -39240,7 +38848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57a89cf6-a508-427c-8541-76afd508f93f")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR01"
 			(at 226.06 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -39300,7 +38908,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR022")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -39440,7 +39048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f8cc62c-a7f1-4617-bfca-cefec3fff41d")
-		(property "Reference" "TP2"
+		(property "Reference" "TP1"
 			(at 185.166 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39534,7 +39142,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "TP2")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -39551,7 +39159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "617e41b4-4bad-4014-937a-761f73eeecb7")
-		(property "Reference" "R16"
+		(property "Reference" "R13"
 			(at 218.694 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39648,7 +39256,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R16")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -39665,7 +39273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6577749c-1450-473c-9818-b9aa25dd9be9")
-		(property "Reference" "C4"
+		(property "Reference" "C8"
 			(at 120.904 318.008 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39773,7 +39381,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C4")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -39791,7 +39399,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69b40ac9-7a87-4cbb-b490-20961572a104")
-		(property "Reference" "C8"
+		(property "Reference" "C5"
 			(at 104.14 76.2062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39888,7 +39496,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C8")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -39905,7 +39513,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6edf6c36-adcb-4eb7-8292-55e7d6522e3b")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 131.826 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40002,7 +39610,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -40019,7 +39627,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79d5904c-caf6-42e1-bdc6-8075c28efbb2")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR021"
 			(at 228.6 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -40079,7 +39687,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR019")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -40096,7 +39704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7af0f32b-051c-4b27-a320-35349677615a")
-		(property "Reference" "C7"
+		(property "Reference" "C14"
 			(at 135.636 340.868 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40202,7 +39810,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C7")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -40219,7 +39827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b6026c9-0daf-4175-aeea-edb026d51010")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR08"
 			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -40279,7 +39887,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR012")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -40296,7 +39904,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "820f3dbe-8252-4612-8b49-ba81d9815f99")
-		(property "Reference" "C2"
+		(property "Reference" "C10"
 			(at 102.87 319.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40393,7 +40001,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C2")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -40410,7 +40018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "894e9bf9-abe9-4f40-9086-e791120ad257")
-		(property "Reference" "L4"
+		(property "Reference" "L1"
 			(at 220.726 64.008 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40505,7 +40113,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "L4")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -40635,7 +40243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bf2a562-113e-403a-a125-41cde5b41976")
-		(property "Reference" "D20"
+		(property "Reference" "D19"
 			(at 105.7275 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40697,7 +40305,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D20")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -40714,7 +40322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c673bf8-c00c-462b-896a-73e19fa79b1c")
-		(property "Reference" "R4"
+		(property "Reference" "R8"
 			(at 121.412 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40811,7 +40419,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R4")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -40829,7 +40437,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "900f6dea-f9c3-4a8f-834c-44ced0338221")
-		(property "Reference" "D19"
+		(property "Reference" "D8"
 			(at 105.7275 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40891,7 +40499,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D19")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -40908,7 +40516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91c1e697-8a03-4e76-b90d-a6a543d2377f")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR010"
 			(at 227.33 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -40968,7 +40576,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR023")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -40985,7 +40593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93ae4d11-e001-434c-80e4-1b3e496d2098")
-		(property "Reference" "R14"
+		(property "Reference" "R9"
 			(at 220.98 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41080,7 +40688,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R14")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -41097,7 +40705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95de3aac-db06-4641-9d0b-1b4954baf1fd")
-		(property "Reference" "R18"
+		(property "Reference" "R6"
 			(at 232.918 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41192,7 +40800,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R18")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -41209,7 +40817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96c1800a-d8a2-4068-9a13-dbce0208b509")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 180.34 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -41269,7 +40877,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -41286,7 +40894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97af6acb-d3a2-407c-9e95-0ee012f046e5")
-		(property "Reference" "D8"
+		(property "Reference" "D7"
 			(at 242.316 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41392,7 +41000,86 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D8")
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 209.55 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9aff7324-8c98-4067-8fe9-5317986260d7")
+		(property "Reference" "D4"
+			(at 209.042 71.374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 208.788 72.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 209.55 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 209.55 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 209.55 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bf70479-d941-4c2f-9703-8717886eaf11")
+		)
+		(pin "2"
+			(uuid "d36a9178-ac32-4f1e-a98a-f85a69a6703d")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -41410,7 +41097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1cbdc14-c8c5-4841-b142-d9c95b5c2cfc")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR024"
 			(at 146.05 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -41470,7 +41157,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR07")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -41488,7 +41175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a33f36c7-795d-4fb0-8e0e-9d14ea4f19cc")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR016"
 			(at 177.8 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -41548,7 +41235,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR014")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -41565,7 +41252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4d591e1-ff18-4d8e-ac53-0b0f3e3c50ae")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 127 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41625,7 +41312,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -41643,7 +41330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0a16253-4f36-4623-836c-2eec2a1e511f")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41703,7 +41390,86 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR03")
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 219.71 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b336aa3c-ba5a-4e81-9bd3-a5ada278f2d0")
+		(property "Reference" "D2"
+			(at 219.71 55.372 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 219.71 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 219.71 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 219.71 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 219.71 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d9b466e-21e6-40e5-b517-1a3d00c55826")
+		)
+		(pin "2"
+			(uuid "d21a3580-770a-4280-a93d-b3a788fa6de4")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -41721,7 +41487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5d612e8-da95-40d0-b5ec-b549677fc1e9")
-		(property "Reference" "L1"
+		(property "Reference" "L3"
 			(at 86.36 307.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41816,7 +41582,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "L1")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -41833,7 +41599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3fb08af-576d-4165-97e1-f6a87918c0a8")
-		(property "Reference" "C1"
+		(property "Reference" "C9"
 			(at 84.328 318.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41930,7 +41696,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C1")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -41948,7 +41714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c77db03e-e6f9-4a9a-a701-0972b23cf7f0")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR018"
 			(at 118.11 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -42008,7 +41774,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR04")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -42025,7 +41791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf05bdc1-8703-434f-bdd6-f397095ae927")
-		(property "Reference" "D3"
+		(property "Reference" "D6"
 			(at 39.624 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42087,7 +41853,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D3")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -42105,7 +41871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4077a06-7a36-4912-8302-d5011a963c42")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR019"
 			(at 90.17 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -42165,7 +41931,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR01")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -42182,7 +41948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d44a97a3-42f3-4d80-af77-1e5816101599")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 57.15 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42294,7 +42060,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -42311,7 +42077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da8a0bc7-7198-48e3-a2e7-56384340e6e2")
-		(property "Reference" "R6"
+		(property "Reference" "R2"
 			(at 142.494 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42408,7 +42174,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R6")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -42425,7 +42191,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dea22826-7fba-49f8-8945-d2d0cc15fa2f")
-		(property "Reference" "R17"
+		(property "Reference" "R14"
 			(at 224.79 107.696 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42520,7 +42286,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R17")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -42538,7 +42304,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e02a0c34-1b19-4df5-ab6c-d5ca9b7e3e17")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR025"
 			(at 168.91 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -42598,7 +42364,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR09")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -42616,7 +42382,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e681a2b3-cddd-4d5c-a6ae-9d04f3176471")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR023"
 			(at 219.71 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -42676,7 +42442,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR017")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -42693,7 +42459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7e98484-c0d4-4e04-8614-81e9116354c8")
-		(property "Reference" "D2"
+		(property "Reference" "D3"
 			(at 39.624 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42755,7 +42521,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -42772,7 +42538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb94f552-4017-41df-ae4f-5e3181be6cb4")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 205.486 312.928 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42867,7 +42633,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -42885,7 +42651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efc7b8fa-9385-4f79-963c-a1d87f25c0fc")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR02"
 			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -42945,7 +42711,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR011")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -43041,7 +42807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4c63e7b-6600-44d1-9fba-69007f53f3a7")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR014"
 			(at 185.42 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -43101,7 +42867,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR018")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -43232,7 +42998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9553595-3d1d-4c98-8584-567ece6c38eb")
-		(property "Reference" "R3"
+		(property "Reference" "R16"
 			(at 140.97 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43340,7 +43106,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "R3")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -43357,7 +43123,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa5b341e-483c-4526-8b76-2bf190bcdc0a")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 184.404 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43454,7 +43220,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -43472,7 +43238,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff6b1340-237d-4b8d-af60-b8cccdf17215")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR017"
 			(at 234.95 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -43532,7 +43298,7 @@
 		(instances
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "#PWR020")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
