@@ -5471,6 +5471,16 @@
 		)
 		(uuid "0f7e28bb-85a0-4a69-a0b2-d703700172b7")
 	)
+	(text "Modify this to the new net on the Inhibit system and recheck if this works"
+		(exclude_from_sim no)
+		(at 370.332 43.688 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "13576edf-5903-4f59-a042-e09903d73afa")
+	)
 	(text "This is the calculation of the voltage divider."
 		(exclude_from_sim no)
 		(at -44.577 131.953 0)
@@ -5926,6 +5936,16 @@
 		)
 		(uuid "e5e3a2e3-2cba-4621-8bad-bac6acb93b82")
 	)
+	(text "Update Notes for this sensor"
+		(exclude_from_sim no)
+		(at 252.222 94.234 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e60b9b20-a7a2-4eed-b98f-ae65933ccc2f")
+	)
 	(text "Thermocouple Amplifer Circuit \n"
 		(exclude_from_sim no)
 		(at 152.908 222.758 0)
@@ -5968,6 +5988,16 @@
 			)
 		)
 		(uuid "f0f5a8e7-6a8f-47a3-8c06-bb710513bdec")
+	)
+	(text "<--- Change this to source of the Inhibit before the GND"
+		(exclude_from_sim no)
+		(at 273.304 84.074 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+		(uuid "f195ec1b-e76b-4339-a67e-30fcedadadc1")
 	)
 	(text "VEN: This enable is used to help lower power consumption but \nis not required"
 		(exclude_from_sim no)
@@ -6275,16 +6305,16 @@
 		(uuid "b6c5f3a8-9b5f-4776-8450-b8165c3217e5")
 	)
 	(junction
+		(at 236.22 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b96c02fd-f7b0-458e-9c39-787d1c659280")
+	)
+	(junction
 		(at 375.92 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbd0afb2-6ef5-41bd-856e-58207581c0c0")
-	)
-	(junction
-		(at 236.22 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc17958c-6b23-4dba-a206-c66cba71a22b")
 	)
 	(junction
 		(at 66.04 168.91)
@@ -7272,7 +7302,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 82.55) (xy 397.51 83.82)
+			(xy 397.51 78.74) (xy 397.51 83.82)
 		)
 		(stroke
 			(width 0)
@@ -8082,7 +8112,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 83.82) (xy 246.38 83.82)
+			(xy 236.22 83.82) (xy 241.3 83.82)
 		)
 		(stroke
 			(width 0)
@@ -8099,16 +8129,6 @@
 			(type default)
 		)
 		(uuid "c6b1f03a-ee09-499f-864a-b7fff72fe24f")
-	)
-	(wire
-		(pts
-			(xy 392.43 82.55) (xy 397.51 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c742239b-3bf2-453e-98b1-3ae6518e18dd")
 	)
 	(wire
 		(pts
@@ -28272,30 +28292,6 @@
 		)
 		(uuid "d7d370a3-189b-4173-8430-d967f8a5ad93")
 	)
-	(global_label "Cell 3-"
-		(shape input)
-		(at 241.3 76.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0650ab79-72e9-444f-8260-0b052e92e819")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.7237 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "CB1"
 		(shape input)
 		(at 478.79 85.09 180)
@@ -28610,7 +28606,55 @@
 	)
 	(global_label "Cell 3-"
 		(shape input)
-		(at 392.43 82.55 180)
+		(at 241.3 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d8936f2-8259-4acb-8427-b69f4ccbbbe4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.7237 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Cell 3-"
+		(shape input)
+		(at 397.51 78.74 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96266eac-63d8-4726-ad6d-171374cd8246")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 397.51 68.3163 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Inhibit_GND"
+		(shape input)
+		(at 363.22 46.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -28618,9 +28662,9 @@
 			)
 			(justify right)
 		)
-		(uuid "96266eac-63d8-4726-ad6d-171374cd8246")
+		(uuid "9956a270-0807-4912-9a86-7bde358c920e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 382.0063 82.55 0)
+			(at 349.4096 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28717,6 +28761,30 @@
 		(uuid "b045e287-9e9a-456a-bdfb-c4b9850a2f87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 514.6137 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Inhibit_GND"
+		(shape input)
+		(at 241.3 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6d7eeae-f665-4814-9426-6f3f4f3624a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 255.1104 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31917,84 +31985,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 363.22 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a16be6f-0517-49bc-8f06-f95bb6f2ce4e")
-		(property "Reference" "#PWR044"
-			(at 363.22 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 363.22 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 363.22 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 363.22 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51f2ce89-f626-43fe-9d4c-3492c69396b0")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 207.01 54.61 90)
 		(unit 1)
@@ -34494,7 +34484,7 @@
 			)
 		)
 		(property "Value" "SUD23N06-31-GE3"
-			(at 87.63 53.086 90)
+			(at 86.106 53.086 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37578,84 +37568,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 246.38 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c70fcd87-ed67-404d-bf96-b778a36fafbb")
-		(property "Reference" "#PWR043"
-			(at 246.38 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 246.38 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 246.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fbcaa794-d7f7-4d63-b551-97a42ad00467")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "#PWR043")
 					(unit 1)
 				)
 			)

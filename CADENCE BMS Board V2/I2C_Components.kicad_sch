@@ -896,9 +896,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Sensors go into these pins"
+	(text "Sensors from the BMS go into these pins"
 		(exclude_from_sim no)
-		(at 49.53 72.136 0)
+		(at 45.212 72.136 0)
 		(effects
 			(font
 				(size 0.762 0.762)

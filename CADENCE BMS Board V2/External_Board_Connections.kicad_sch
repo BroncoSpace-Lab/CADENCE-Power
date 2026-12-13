@@ -9212,7 +9212,7 @@
 			)
 		)
 	)
-	(global_label "Cell 3-"
+	(global_label "Inhibit_GND"
 		(shape input)
 		(at 364.49 176.53 180)
 		(fields_autoplaced yes)
@@ -9224,7 +9224,7 @@
 		)
 		(uuid "2c46ff76-5d6b-4394-98d9-6d7bdd4dc7fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 354.0663 176.53 0)
+			(at 350.6796 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
