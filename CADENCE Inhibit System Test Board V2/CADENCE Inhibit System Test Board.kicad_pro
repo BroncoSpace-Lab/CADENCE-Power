@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.300387,
         0.526,
         0.78,
@@ -279,7 +280,28 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "lib_symbol_mismatch|469900|571500|1f726e46-d462-45a7-8c63-98b22940e6fc|00000000-0000-0000-0000-000000000000|||",
+        "Do not update from library because this diode has 3 pins it shows as a warning."
+      ],
+      [
+        "lib_symbol_mismatch|469900|749300|8c01bd98-ff0c-4ba0-b737-b0788b688d6b|00000000-0000-0000-0000-000000000000|||",
+        "Do not update from library because this diode has 3 pins it shows as a warning."
+      ],
+      [
+        "lib_symbol_mismatch|596900|571500|972c6437-6b01-4ffc-80bd-cf73cf01c6c8|00000000-0000-0000-0000-000000000000|||",
+        "Do not update from library because this diode has 3 pins it shows as a warning."
+      ],
+      [
+        "lib_symbol_mismatch|596900|749300|d2376261-0658-430e-a858-7b1a5f71f1e4|00000000-0000-0000-0000-000000000000|||",
+        "Do not update from library because this diode has 3 pins it shows as a warning."
+      ],
+      [
+        "multiple_net_names|723900|914400|d333a950-2dff-4a1c-a2f1-328845123c5d|c1d71364-71d9-4150-8674-71cfadc73994|/191bd9c3-424d-41a4-b898-2e1885f219ad|/191bd9c3-424d-41a4-b898-2e1885f219ad|/191bd9c3-424d-41a4-b898-2e1885f219ad",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
