@@ -4525,12 +4525,6 @@
 		(uuid "03b99d01-8a1e-4d07-9bab-7e961509fe75")
 	)
 	(junction
-		(at 53.34 312.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08af3617-2320-47b2-9add-dfa8dd5ca501")
-	)
-	(junction
 		(at 147.32 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4631,6 +4625,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ce7fad6-738e-41a8-91bd-9810935a7d31")
+	)
+	(junction
+		(at 53.34 312.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "683c98bb-a50d-4a42-8a27-e5d5dba322fe")
 	)
 	(junction
 		(at 170.18 215.9)
@@ -5931,6 +5931,16 @@
 			(type default)
 		)
 		(uuid "a88dc757-ae14-427b-9860-3abfd365d8b1")
+	)
+	(wire
+		(pts
+			(xy 53.34 311.15) (xy 53.34 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc416f6-584c-4b80-bca3-d991c3638dea")
 	)
 	(wire
 		(pts
@@ -37752,7 +37762,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 53.34 312.42 0)
+		(at 53.34 311.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37763,7 +37773,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f69daa6-d97f-4773-9545-3b450b3c48a9")
 		(property "Reference" "#FLG01"
-			(at 53.34 310.515 0)
+			(at 53.34 309.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37774,7 +37784,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 53.34 307.34 0)
+			(at 53.34 306.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37784,7 +37794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 312.42 0)
+			(at 53.34 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37795,7 +37805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 312.42 0)
+			(at 53.34 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37806,7 +37816,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 53.34 312.42 0)
+			(at 53.34 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43118,6 +43128,32 @@
 					(unit 1)
 				)
 			)
+		)
+	)
+	(group ""
+		(uuid "b7d120b1-9568-48ac-8217-b8afe68ce1f4")
+		(members "007fb9ce-d3e0-4d5c-81d4-7f994150ea1f" "05bc0e21-dbd3-4407-a35c-05520bd44a2f"
+			"0e273541-8d8a-4714-aa65-da28534831cb" "1164128a-b912-49cf-a529-198d768fce41"
+			"129f7c94-e3c7-4cca-b9e4-cea5a190865b" "17c84e95-8efe-41e0-a520-a63eda35435c"
+			"236e75fe-57d4-428c-bc54-ff143098a20e" "28460f97-cb54-440f-89d3-db29191399ed"
+			"3191bbf4-008d-4a7f-8dd9-991d5272a99d" "359e56e7-59ce-4a20-b420-d2e1e49f8ccf"
+			"3c2bde33-e389-41fb-882d-b98528cb089f" "425bd630-35ed-416a-afbb-6e57aa78138a"
+			"475e334f-2325-4740-82d1-f842bd35a2ff" "4892b4a2-4da0-4fd4-b2be-7fc1b5c90189"
+			"4b3518f5-df11-44e3-8f80-5520d274d599" "535369da-6126-4946-9cbe-abe7a9c8e421"
+			"5be106fb-b83d-492b-94ff-56318dd79b97" "639d9a13-5d56-4e60-8635-b7db958891be"
+			"6ca71fb6-ef67-4046-a616-f4c5dc6fa6fa" "6f78bf6f-4cc9-419b-92c1-e3936ff7f748"
+			"756fcd74-f2ef-466b-9bcd-c178f67fbaf4" "7b6cea73-6a40-458a-ae14-8e3de0366b8b"
+			"7c909248-13e2-4ac4-8447-bdf056ee5255" "93054683-93fc-4e59-827b-b469075452c6"
+			"968f26a8-1cad-4eb6-87c0-e4e1d4d600cc" "991d3d41-c84a-42a4-a8ac-dd811cb74e68"
+			"9aea35fc-b5c6-412b-aa38-f9e823bdac6b" "a4a83a47-d3c2-49af-9ab5-b294c2cf9129"
+			"a66e2062-c006-4efc-a666-5bcc17e5ce07" "a983b3e6-d11f-4f9b-be4b-373fea3a2800"
+			"b18a58e5-f845-440b-9877-6732ab26ccc5" "b747d30e-3564-4b32-aef2-353c75a94361"
+			"b7ea8c18-e7e7-4821-b6d2-a2900d7c8afb" "c50fbba8-3ef0-4345-a979-d3c2a42921ea"
+			"d370917c-e9d6-4243-ae11-f611bec92b14" "dbcfc5d0-ffa3-44fe-a1ca-c0f151de855e"
+			"dbeb3b29-54f1-4a54-a40c-a6f7e2baaf0e" "ec07c8e9-b52d-4591-80d5-fa9652cf4579"
+			"eed55ba4-1591-4a8e-89d2-001ac12588a5" "f38bf83d-cd62-46f5-acdf-138e79ee0b7e"
+			"f4703e0c-cca6-4f2a-8a8a-39a5f72ffe60" "f862dcf0-4c60-4fdd-b4ea-8012fe19f8b0"
+			"fcdc8bc2-9e8d-438d-a4f5-3130921022ab" "fd4ec4cc-6fca-464b-970d-27f9a13ebabd"
 		)
 	)
 	(group ""

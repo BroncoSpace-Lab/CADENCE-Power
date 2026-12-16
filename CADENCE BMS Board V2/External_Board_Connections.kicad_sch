@@ -4693,16 +4693,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 74.93) (xy 372.11 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19c396d1-df9b-48b4-8bd5-dd19f78f3cef")
-	)
-	(wire
-		(pts
 			(xy 236.22 63.5) (xy 234.95 63.5)
 		)
 		(stroke
@@ -4883,7 +4873,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 77.47) (xy 372.11 77.47)
+			(xy 373.38 77.47) (xy 377.19 77.47)
 		)
 		(stroke
 			(width 0)
@@ -10570,6 +10560,30 @@
 			)
 		)
 	)
+	(global_label "TEST_PWR"
+		(shape input)
+		(at 377.19 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec13bb6d-0a94-4078-9be1-76b9b641b55c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 364.9521 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Solar3-"
 		(shape input)
 		(at 73.66 119.38 0)
@@ -11666,7 +11680,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 377.19 74.93 0)
+		(at 382.27 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11674,10 +11688,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "300ae1a4-3886-40dc-8a6f-dfe2f1d49c32")
 		(property "Reference" "J22"
-			(at 379.73 74.9299 0)
+			(at 384.81 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11688,7 +11701,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 379.73 77.4699 0)
+			(at 380.492 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11699,7 +11712,7 @@
 			)
 		)
 		(property "Footprint" "JST_CON:SHDR2W120P580X500_2X1_790X1380X1460P"
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11710,7 +11723,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11721,7 +11734,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11732,7 +11745,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11743,7 +11756,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11754,7 +11767,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 377.19 74.93 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16176,84 +16189,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 368.3 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cf793985-5572-4f2b-b7a6-d91fe5a95a00")
-		(property "Reference" "#PWR077"
-			(at 368.3 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB PWR"
-			(at 368.554 71.374 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 368.3 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 368.3 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 368.3 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49da39d1-99d7-4066-acf3-d97c124a391b")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
-					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 63.5 186.69 0)
 		(unit 1)
@@ -17570,7 +17505,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 368.3 77.47 0)
+		(at 373.38 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17581,7 +17516,7 @@
 		(fields_autoplaced yes)
 		(uuid "f52dee1a-c114-4c64-9bc6-5c4908095889")
 		(property "Reference" "#PWR078"
-			(at 368.3 83.82 0)
+			(at 373.38 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17592,7 +17527,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 368.3 82.55 0)
+			(at 373.38 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17602,7 +17537,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 77.47 0)
+			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17613,7 +17548,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 77.47 0)
+			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17624,7 +17559,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 368.3 77.47 0)
+			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
