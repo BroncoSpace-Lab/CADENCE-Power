@@ -4236,7 +4236,7 @@
 		)
 		(uuid "a01b5de4-dee6-45ab-8e59-82c23ced39a9")
 	)
-	(text "Thermistor will be an \nexternal component \nattached to battery pack. \n(Needs external connectors)\n(4) 10k Ω B = 3380\n\nAdded 910Ω (4.1)"
+	(text "Thermistor will be an \nexternal component \nattached to battery pack. \n(One lead to pin 1 J1 \nand one lead to pin 2 J1)\n(4) 10k Ω B = 3380\n\nAdded 910Ω (4.1)"
 		(exclude_from_sim no)
 		(at 143.002 126.238 0)
 		(effects
@@ -37972,7 +37972,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4730APF(3V9)"
+		(property "Value" "1SMA4732AG"
 			(at 220.218 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37982,7 +37982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P12.70mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 219.71 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -37993,7 +37993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756601058498367488-C7497908.pdf?response-content-disposition=attachment%3B%20filename%3DC7497908.pdf%3B%20filename%2A%3DUTF-8%27%27C7497908.pdf&x-oss-date=20260624T054434Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rcf9Ll2JxY5amCVGr00TgEZe1o1rXj1jz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZh5nyZG4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgrhSvMBYnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkINmmmvKKWD5sagAFFFk53OfHjaqvlOsyRda8wzajzMqbhTzhWsbUnJgH5IaaUvUe5tgyfa3kYTQoHuv7eWdtp22TGsAL2Z5TPBc3kVwCiLQvdn4qmHBpdrfa6ESv%2BPHXfy2DUR5yy%2B2g%2BIPuOk%2FBc%2BUTkQfoFtZsV3%2BNSD5HRaFb4ME5V0ON%2BR41SuCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYi4hQ5CyRkiVLE58QibD9pH4%2F20260624%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=663f02ea4d7f9b72b14d4ebcd9bb5c36515a81bbd23390430cdfbe3dbc66968c"
+		(property "Datasheet" ""
 			(at 219.71 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -38004,7 +38004,7 @@
 				)
 			)
 		)
-		(property "Description" "https://jlcpcb.com/partdetail/ST_Semtech-1N4730APFM/C7497908"
+		(property "Description" "https://jlcpcb.com/partdetail/Shikues-1SMA4732AG/C433399"
 			(at 219.71 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -40012,7 +40012,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "https://jlcpcb.com/partdetail/10705-SMDRH105R220MT/C10165"
 			(at 220.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -40507,7 +40507,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.05"
 			(at 232.918 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40517,7 +40517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 232.664 76.454 90)
 			(hide yes)
 			(show_name no)
@@ -40539,7 +40539,7 @@
 				)
 			)
 		)
-		(property "Description" "https://jlcpcb.com/partdetail/TEConnectivity-TLRP3A30CR100FTE/C4033889"
+		(property "Description" "https://jlcpcb.com/partdetail/prosemi-LMJ12MF1P0R050/C5121702"
 			(at 232.41 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -41220,7 +41220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Display_7Segment:7SEGMENT-LED__HDSM531_HDSM533_SMD"
+		(property "Footprint" ""
 			(at 168.91 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -41231,7 +41231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "Go to website to find datasheet"
 			(at 168.91 142.24 0)
 			(hide yes)
 			(show_name no)

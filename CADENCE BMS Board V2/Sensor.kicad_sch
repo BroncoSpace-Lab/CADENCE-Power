@@ -41801,22 +41801,22 @@
 			)
 		)
 		(pin "2"
-			(uuid "a56a7fbe-5223-4898-82b3-5f270894bb52")
+			(uuid "a56a7fbe-5223-4898-82b3-5f270894bb53")
 		)
 		(pin "1"
-			(uuid "fef8c16e-ccb8-48d9-88bc-bc0b3b114276")
+			(uuid "fef8c16e-ccb8-48d9-88bc-bc0b3b114277")
 		)
 		(pin "3"
-			(uuid "8fff5940-bf76-4e55-bd71-efaf58164c65")
+			(uuid "8fff5940-bf76-4e55-bd71-efaf58164c66")
 		)
 		(pin "5"
-			(uuid "d8f3d59e-81b4-4aab-abb9-889b92f80a25")
+			(uuid "d8f3d59e-81b4-4aab-abb9-889b92f80a26")
 		)
 		(pin "4"
-			(uuid "0f177bd1-c122-4643-8bfa-aae91c1320a4")
+			(uuid "0f177bd1-c122-4643-8bfa-aae91c1320a5")
 		)
 		(pin "6"
-			(uuid "b2b8897d-0f61-4240-be4d-eb34da8e2aec")
+			(uuid "b2b8897d-0f61-4240-be4d-eb34da8e2aed")
 		)
 		(instances
 			(project "BMS V2"
