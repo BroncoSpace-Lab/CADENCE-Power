@@ -35377,7 +35377,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 163.068 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -35797,7 +35797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 159.512 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -41220,7 +41220,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Display_7Segment:7SEGMENT-LED__HDSM531_HDSM533_SMD"
 			(at 168.91 142.24 0)
 			(hide yes)
 			(show_name no)
