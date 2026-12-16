@@ -5439,13 +5439,7 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "904a191c-aa70-4152-bf58-cec847e214df")
-	)
-	(junction
-		(at 115.57 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "914bea4e-71a6-485c-acc6-dd4a186c9ef9")
-	)
+	)
 	(junction
 		(at 215.9 193.04)
 		(diameter 0)
@@ -43617,7 +43611,7 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
+		(property "Value" "Inhibit_RTN"
 			(at 365.76 182.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45070,7 +45064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2397937b-90fe-4efd-8584-6d4cae6fbf1b")
-		(property "Reference" "TP9"
+		(property "Reference" "TP8"
 			(at 229.87 27.9399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45131,7 +45125,7 @@
 		(instances
 			(project "CADENCE Inhibit System Test Board"
 				(path "/191bd9c3-424d-41a4-b898-2e1885f219ad"
-					(reference "TP9")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -45159,8 +45153,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 190.5 175.768 0)
+		(property "Value" "Inhibit_RTN"
+			(at 195.072 177.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47361,8 +47355,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 166.37 202.438 0)
+		(property "Value" "Inhibit_RTN"
+			(at 165.608 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47752,7 +47746,7 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
+		(property "Value" "Inhibit_RTN"
 			(at 116.84 172.466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47953,8 +47947,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 191.77 100.838 0)
+		(property "Value" "Inhibit_RTN"
+			(at 196.85 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49017,8 +49011,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 190.5 141.478 0)
+		(property "Value" "Inhibit_RTN"
+			(at 195.58 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -49727,8 +49721,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 166.37 160.528 0)
+		(property "Value" "Inhibit_RTN"
+			(at 165.608 164.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50158,7 +50152,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9a9ddac3-580e-4ef2-9d2c-ab7256438250")
 		(property "Reference" "#PWR011"
 			(at 142.24 81.28 0)
@@ -50171,8 +50164,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 144.78 76.1999 0)
+		(property "Value" "Inhibit_RTN"
+			(at 146.558 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50670,8 +50663,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 166.37 51.308 0)
+		(property "Value" "Inhibit_RTN"
+			(at 165.608 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51060,7 +51053,7 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
+		(property "Value" "Inhibit_RTN"
 			(at 126.238 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51353,7 +51346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc8e8fe9-f653-4e5c-bf06-d9da880c1512")
-		(property "Reference" "TP8"
+		(property "Reference" "TP7"
 			(at 229.87 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51414,7 +51407,7 @@
 		(instances
 			(project "CADENCE Inhibit System Test Board"
 				(path "/191bd9c3-424d-41a4-b898-2e1885f219ad"
-					(reference "TP8")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -51521,8 +51514,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 191.77 217.678 0)
+		(property "Value" "Inhibit_RTN"
+			(at 196.596 218.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51599,7 +51592,7 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
+		(property "Value" "Inhibit_RTN"
 			(at 375.92 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52499,8 +52492,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 166.37 126.238 0)
+		(property "Value" "Inhibit_RTN"
+			(at 165.354 131.572 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52802,8 +52795,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 192.278 66.04 0)
+		(property "Value" "Inhibit_RTN"
+			(at 196.85 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52879,8 +52872,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 166.37 86.868 0)
+		(property "Value" "Inhibit_RTN"
+			(at 165.354 90.678 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54022,7 +54015,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eaf4cbef-cbbe-4c31-b054-58bc69df3687")
 		(property "Reference" "#PWR010"
 			(at 132.08 81.28 0)
@@ -54035,8 +54027,8 @@
 				)
 			)
 		)
-		(property "Value" "VSS"
-			(at 134.62 76.1999 0)
+		(property "Value" "Inhibit_RTN"
+			(at 130.302 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54400,86 +54392,7 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 115.57 165.1 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8660f0c-8458-47ec-9afc-c24aeee1d56a")
-		(property "Reference" "TP7"
-			(at 120.65 163.8299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VSS"
-			(at 120.65 166.3699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-			(at 115.57 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 115.57 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a4986cf-b176-4bd6-9d57-8b243ffaec03")
-		)
-		(instances
-			(project "CADENCE Inhibit System Test Board"
-				(path "/191bd9c3-424d-41a4-b898-2e1885f219ad"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x02_Odd_Even")
 		(at 92.71 71.12 0)
