@@ -3883,7 +3883,7 @@
 	)
 	(rectangle
 		(start 306.07 162.56)
-		(end 391.16 186.69)
+		(end 391.16 199.39)
 		(stroke
 			(width 0)
 			(type default)
@@ -4155,6 +4155,16 @@
 			(justify left)
 		)
 		(uuid "83aaed81-b3a9-49fe-9ada-323d8525e464")
+	)
+	(text "This is test ring to short Inhibit_GND in the event that the shunt resistor fails."
+		(exclude_from_sim no)
+		(at 348.996 197.612 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "873bfef6-62a6-4faf-82b7-2850b042b39e")
 	)
 	(text "Chassis is connected with these mounting holes"
 		(exclude_from_sim no)
@@ -4630,6 +4640,16 @@
 			(type default)
 		)
 		(uuid "08ed36a3-5662-4a5e-a207-c1309a3defea")
+	)
+	(wire
+		(pts
+			(xy 349.25 187.96) (xy 349.25 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c6c45e5-f7de-4648-8a70-41016c246f59")
 	)
 	(wire
 		(pts
@@ -5480,6 +5500,16 @@
 			(type default)
 		)
 		(uuid "a47ce75d-f979-4eef-989e-f2767494d6eb")
+	)
+	(wire
+		(pts
+			(xy 346.71 187.96) (xy 349.25 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7695c07-4766-44f7-87c6-a42921128042")
 	)
 	(wire
 		(pts
@@ -9472,7 +9502,7 @@
 	)
 	(global_label "Inhibit_GND"
 		(shape input)
-		(at 364.49 176.53 180)
+		(at 367.03 171.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9482,7 +9512,7 @@
 		)
 		(uuid "2c46ff76-5d6b-4394-98d9-6d7bdd4dc7fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 350.6796 176.53 0)
+			(at 353.2196 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9736,7 +9766,7 @@
 	)
 	(global_label "Inhibit_RTN"
 		(shape input)
-		(at 364.49 179.07 180)
+		(at 367.03 173.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9746,7 +9776,7 @@
 		)
 		(uuid "5a2f6416-5f8d-4959-8f32-ef0b577940ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 350.982 179.07 0)
+			(at 353.522 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,7 +9982,7 @@
 	)
 	(global_label "UNREG"
 		(shape input)
-		(at 364.49 173.99 180)
+		(at 367.03 168.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9962,7 +9992,7 @@
 		)
 		(uuid "7be83980-4b56-4895-8125-c4b6a15d22a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 355.1548 173.99 0)
+			(at 357.6948 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10408,7 +10438,7 @@
 	)
 	(global_label "V_mppt_i"
 		(shape input)
-		(at 322.58 176.53 180)
+		(at 325.12 171.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10418,7 +10448,7 @@
 		)
 		(uuid "c21256b7-62a1-4c2f-8e8f-21b31eaecfdd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 311.2492 176.53 0)
+			(at 313.7892 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10480,7 +10510,7 @@
 	)
 	(global_label "Cell 1+"
 		(shape input)
-		(at 364.49 171.45 180)
+		(at 367.03 166.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10490,7 +10520,7 @@
 		)
 		(uuid "d5767447-ee01-475e-b68d-566c57a572ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 354.0663 171.45 0)
+			(at 356.6063 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10696,7 +10726,7 @@
 	)
 	(global_label "V_mppt_o"
 		(shape input)
-		(at 322.58 173.99 180)
+		(at 325.12 168.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10706,7 +10736,7 @@
 		)
 		(uuid "ff53b512-65e0-45a4-80e4-5b944d7b6792")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 310.705 173.99 0)
+			(at 313.245 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11316,6 +11346,83 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
+		(at 346.71 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15abba41-c6c1-42cf-95a4-c2dee8d2c693")
+		(property "Reference" "TP26"
+			(at 343.408 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 343.408 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
+			(at 346.71 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 346.71 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06e17573-c001-4d71-99f2-b684a41bde17")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
 		(at 287.02 60.96 0)
 		(mirror y)
 		(unit 1)
@@ -11421,6 +11528,84 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
 					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 349.25 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17d79a7b-30d2-423a-a61f-16839ad507fe")
+		(property "Reference" "#PWR089"
+			(at 349.25 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 349.25 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 349.25 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80a8d5b5-1fc2-49ae-8154-a7c14b573183")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -13498,7 +13683,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 369.57 173.99 0)
+		(at 372.11 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13509,7 +13694,7 @@
 		(fields_autoplaced yes)
 		(uuid "6bb40951-bbcf-466d-ab3a-c79dcf6e03ac")
 		(property "Reference" "J21"
-			(at 372.11 173.9899 0)
+			(at 374.65 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13520,7 +13705,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 372.11 176.5299 0)
+			(at 374.65 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13531,7 +13716,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13542,7 +13727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13553,7 +13738,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13564,7 +13749,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13575,7 +13760,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13586,7 +13771,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 369.57 173.99 0)
+			(at 372.11 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14969,7 +15154,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 327.66 173.99 0)
+		(at 330.2 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14980,7 +15165,7 @@
 		(fields_autoplaced yes)
 		(uuid "a0d8fc8f-5393-454c-befc-b529b667a9f2")
 		(property "Reference" "J20"
-			(at 330.2 173.9899 0)
+			(at 332.74 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14991,7 +15176,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 330.2 176.5299 0)
+			(at 332.74 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15002,7 +15187,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15013,7 +15198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15024,7 +15209,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15035,7 +15220,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15046,7 +15231,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15057,7 +15242,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 327.66 173.99 0)
+			(at 330.2 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
