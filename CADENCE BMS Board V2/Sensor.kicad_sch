@@ -3438,7 +3438,7 @@
 					)
 				)
 				(pin output line
-					(at 17.78 12.7 180)
+					(at 17.78 11.43 180)
 					(length 5.08)
 					(name "ALERT_1"
 						(effects
@@ -6815,6 +6815,12 @@
 		(uuid "300aa983-3bfa-4b2c-8b9a-66a52c157bd6")
 	)
 	(junction
+		(at 236.22 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "338cf758-5661-4fa3-aeb6-5ac39b9fae3a")
+	)
+	(junction
 		(at 105.41 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6987,12 +6993,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6c5f3a8-9b5f-4776-8450-b8165c3217e5")
-	)
-	(junction
-		(at 236.22 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b96c02fd-f7b0-458e-9c39-787d1c659280")
 	)
 	(junction
 		(at 375.92 68.58)
@@ -9084,7 +9084,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 83.82) (xy 241.3 83.82)
+			(xy 236.22 83.82) (xy 243.84 83.82)
 		)
 		(stroke
 			(width 0)
@@ -9374,7 +9374,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 267.97) (xy 158.75 267.97)
+			(xy 156.21 269.24) (xy 158.75 269.24)
 		)
 		(stroke
 			(width 0)
@@ -31210,7 +31210,7 @@
 	)
 	(global_label "Inhibit_RTN"
 		(shape input)
-		(at 241.3 83.82 0)
+		(at 243.84 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -31220,7 +31220,7 @@
 		)
 		(uuid "e26aa28d-def0-47c0-a4e6-40491c77c6a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.808 83.82 0)
+			(at 257.348 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32956,7 +32956,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 158.75 267.97 270)
+		(at 158.75 269.24 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32966,7 +32966,7 @@
 		(dnp no)
 		(uuid "2cecff0b-1a7c-44de-8d30-96443d8712c8")
 		(property "Reference" "TP25"
-			(at 158.496 270.002 90)
+			(at 158.496 271.272 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32977,7 +32977,7 @@
 			)
 		)
 		(property "Value" "Temp Alert"
-			(at 159.004 271.526 90)
+			(at 159.004 272.796 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32988,7 +32988,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-			(at 158.75 273.05 0)
+			(at 158.75 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32999,7 +32999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 273.05 0)
+			(at 158.75 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33010,7 +33010,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 158.75 267.97 0)
+			(at 158.75 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33021,7 +33021,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 158.75 267.97 0)
+			(at 158.75 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33032,7 +33032,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 158.75 267.97 0)
+			(at 158.75 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33043,7 +33043,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 158.75 267.97 0)
+			(at 158.75 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37475,7 +37475,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8edfd87e-9da5-4016-afc5-13b8792d0452")
 		(property "Reference" "#PWR031"
 			(at 246.38 82.55 0)
@@ -37489,7 +37488,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 81.28 0)
+			(at 249.936 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
