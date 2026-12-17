@@ -717,276 +717,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BMS_Components_JLC:HSS3008"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HSS3008"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "HUASHUO(华朔)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "HSS3008"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C51025825"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HSS3008_0_1"
-				(polyline
-					(pts
-						(xy -1.78 2.29) (xy -1.78 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.29) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.78) (xy 1.27 1.78) (xy 1.27 2.54) (xy 3.81 2.54) (xy 3.81 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 0.25 -0.51) (xy 0.25 0.51) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0) (xy 1.27 -2.54) (xy 3.81 -2.54) (xy 3.81 -0.76)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -0.51) (xy -1.27 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.29) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.78) (xy -1.27 -1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0.51) (xy 3.05 -0.76) (xy 4.57 -0.76) (xy 3.81 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.83 0.51) (xy 4.32 0.51) (xy 3.3 0.51) (xy 2.79 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "CADENCE_BMS:BQ34Z100-R2"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6454,6 +6184,16 @@
 		)
 		(uuid "a90dca63-81d1-4111-a4a6-56efccfd67ad")
 	)
+	(text "Make sure to order this from Digikey ---->"
+		(exclude_from_sim no)
+		(at 348.488 68.834 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+		(uuid "aa3eaa44-d080-486e-b4e3-e5eaeb8f1002")
+	)
 	(text "- Put D19 and the beads right at \nJ3, and C41 right at U6.\n- Run solid ground copper from J3 to U6's \nexposed pad. "
 		(exclude_from_sim no)
 		(at 18.034 255.016 0)
@@ -6773,12 +6513,6 @@
 		(uuid "18216404-7e54-48e8-bd77-3da86006da23")
 	)
 	(junction
-		(at 486.41 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a47c6ac-e0bd-4b7a-aef3-95ac69790478")
-	)
-	(junction
 		(at 367.03 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6791,6 +6525,12 @@
 		(uuid "1d569886-9765-49d8-825d-d9335a928bce")
 	)
 	(junction
+		(at 480.06 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d976cdd-bb40-4e02-8f27-f15c93c8df2d")
+	)
+	(junction
 		(at 149.86 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6801,12 +6541,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "293945b7-f77e-4f90-8ccf-3f8f96f1b121")
-	)
-	(junction
-		(at 480.06 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2a999841-f90c-415c-b1c6-6b1c3fe8a4c8")
 	)
 	(junction
 		(at 367.03 90.17)
@@ -6839,10 +6573,10 @@
 		(uuid "372cf169-fb7f-4d9c-9859-afaebfbfd22a")
 	)
 	(junction
-		(at 91.44 55.88)
+		(at 72.39 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3c8f394f-58a8-4aaf-afd4-be0eb2304664")
+		(uuid "420e87c3-52fe-4647-989f-5fea5010a66b")
 	)
 	(junction
 		(at 186.69 54.61)
@@ -6881,6 +6615,12 @@
 		(uuid "5e4ee8b1-d5c5-4b26-8d08-725559f10ecf")
 	)
 	(junction
+		(at 85.09 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f2e6419-d2f8-4869-8174-476e59c83972")
+	)
+	(junction
 		(at 93.98 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6903,6 +6643,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7eb1f37b-b32c-486f-8d1d-a3c525f52342")
+	)
+	(junction
+		(at 486.41 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81ce12a8-132e-4e01-bffa-d36e4b8d374b")
 	)
 	(junction
 		(at 459.74 90.17)
@@ -7007,12 +6753,6 @@
 		(uuid "bd80ee7c-78f5-4a4a-9c10-a7f434dc78ae")
 	)
 	(junction
-		(at 72.39 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf8822a6-077f-466b-8cfe-0dee38c1ee74")
-	)
-	(junction
 		(at 66.04 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7028,7 +6768,7 @@
 		(at 486.41 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c9e0a988-89f2-49c4-bd59-640a0c7f11a2")
+		(uuid "cc62a9d0-a41d-4c3b-a315-d5883c41d318")
 	)
 	(junction
 		(at 40.64 55.88)
@@ -7047,6 +6787,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9d8f074-2606-4ba7-8b7a-728015315dee")
+	)
+	(junction
+		(at 91.44 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e340ca41-3392-480f-9b57-e73919e1a296")
 	)
 	(junction
 		(at 87.63 284.48)
@@ -7089,12 +6835,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc4b3645-d3dc-4421-88e4-8467fb65f737")
-	)
-	(junction
-		(at 85.09 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff67d447-79c2-4bc3-90e2-43d300063899")
 	)
 	(no_connect
 		(at 156.21 284.48)
@@ -7204,7 +6944,7 @@
 	)
 	(wire
 		(pts
-			(xy 486.41 104.14) (xy 502.92 104.14)
+			(xy 478.79 102.87) (xy 482.6 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7251,6 +6991,16 @@
 			(type default)
 		)
 		(uuid "1110066b-b1cd-4384-abd4-09b21c0b5318")
+	)
+	(wire
+		(pts
+			(xy 486.41 104.14) (xy 502.92 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11de6241-ef14-4ab8-a425-f2c5626d3477")
 	)
 	(wire
 		(pts
@@ -7321,16 +7071,6 @@
 			(type default)
 		)
 		(uuid "16c0d07d-eb17-4bf7-a314-e4fb10ceedea")
-	)
-	(wire
-		(pts
-			(xy 85.09 60.96) (xy 85.09 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "186157b6-788b-4c54-b657-49aed701e490")
 	)
 	(wire
 		(pts
@@ -7444,7 +7184,7 @@
 	)
 	(wire
 		(pts
-			(xy 486.41 90.17) (xy 502.92 90.17)
+			(xy 482.6 90.17) (xy 486.41 90.17)
 		)
 		(stroke
 			(width 0)
@@ -7461,16 +7201,6 @@
 			(type default)
 		)
 		(uuid "293cfc0c-b67c-494b-904f-aa69f0ee7057")
-	)
-	(wire
-		(pts
-			(xy 463.55 102.87) (xy 463.55 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29cb3202-7308-4afc-b9cc-1aedf0819a73")
 	)
 	(wire
 		(pts
@@ -7824,7 +7554,7 @@
 	)
 	(wire
 		(pts
-			(xy 471.17 110.49) (xy 474.98 110.49)
+			(xy 468.63 110.49) (xy 472.44 110.49)
 		)
 		(stroke
 			(width 0)
@@ -7904,7 +7634,7 @@
 	)
 	(wire
 		(pts
-			(xy 481.33 85.09) (xy 477.52 85.09)
+			(xy 478.79 85.09) (xy 474.98 85.09)
 		)
 		(stroke
 			(width 0)
@@ -8064,6 +7794,16 @@
 	)
 	(wire
 		(pts
+			(xy 482.6 104.14) (xy 486.41 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64db2d28-7c63-4024-8f0f-38ee91c00834")
+	)
+	(wire
+		(pts
 			(xy 195.58 50.8) (xy 203.2 50.8)
 		)
 		(stroke
@@ -8114,7 +7854,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 102.87) (xy 463.55 102.87)
+			(xy 459.74 102.87) (xy 471.17 102.87)
 		)
 		(stroke
 			(width 0)
@@ -8164,6 +7904,16 @@
 	)
 	(wire
 		(pts
+			(xy 486.41 80.01) (xy 495.3 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f08cf95-0c10-442e-8358-5cbbdaf1d7a2")
+	)
+	(wire
+		(pts
 			(xy 66.04 267.97) (xy 74.93 267.97)
 		)
 		(stroke
@@ -8194,6 +7944,16 @@
 	)
 	(wire
 		(pts
+			(xy 486.41 90.17) (xy 502.92 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70762230-8d8b-46c0-9564-3811deca3bfa")
+	)
+	(wire
+		(pts
 			(xy 236.22 76.2) (xy 246.38 76.2)
 		)
 		(stroke
@@ -8211,16 +7971,6 @@
 			(type default)
 		)
 		(uuid "7200332d-d098-4d38-b68b-c14aee5413c6")
-	)
-	(wire
-		(pts
-			(xy 482.6 104.14) (xy 486.41 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7236c6e3-809f-492b-84d9-79a38c133bf4")
 	)
 	(wire
 		(pts
@@ -8261,6 +8011,16 @@
 			(type default)
 		)
 		(uuid "75890d53-2008-4557-b517-09f33a44e27c")
+	)
+	(wire
+		(pts
+			(xy 482.6 102.87) (xy 482.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "779ae7ab-7cb3-41b9-a30a-1c322e0fe357")
 	)
 	(wire
 		(pts
@@ -8374,6 +8134,16 @@
 	)
 	(wire
 		(pts
+			(xy 345.44 91.44) (xy 350.52 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b4227a-8948-43f5-97e9-fe9909f180d6")
+	)
+	(wire
+		(pts
 			(xy 520.7 91.44) (xy 520.7 71.12)
 		)
 		(stroke
@@ -8381,16 +8151,6 @@
 			(type default)
 		)
 		(uuid "82b94f3b-9c98-439c-be17-fc4ca667123e")
-	)
-	(wire
-		(pts
-			(xy 495.3 80.01) (xy 486.41 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "838a1329-c0b7-41d9-90a7-29192f8f1ba5")
 	)
 	(wire
 		(pts
@@ -8511,16 +8271,6 @@
 			(type default)
 		)
 		(uuid "911da545-f9cd-4d41-aea8-027d753bb4f4")
-	)
-	(wire
-		(pts
-			(xy 463.55 104.14) (xy 474.98 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92286a5a-b837-407c-9925-3503e02d4ce6")
 	)
 	(wire
 		(pts
@@ -8654,16 +8404,6 @@
 	)
 	(wire
 		(pts
-			(xy 482.6 90.17) (xy 486.41 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e8ae7f-1278-4e71-a35b-5d201fef01a8")
-	)
-	(wire
-		(pts
 			(xy 90.17 55.88) (xy 91.44 55.88)
 		)
 		(stroke
@@ -8744,7 +8484,7 @@
 	)
 	(wire
 		(pts
-			(xy 477.52 99.06) (xy 481.33 99.06)
+			(xy 474.98 99.06) (xy 478.79 99.06)
 		)
 		(stroke
 			(width 0)
@@ -8931,6 +8671,16 @@
 			(type default)
 		)
 		(uuid "b8e46337-cb1c-444a-92b7-c137b8134472")
+	)
+	(wire
+		(pts
+			(xy 480.06 115.57) (xy 504.19 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96a8959-2dc1-491c-a06e-7fbb0634ee4f")
 	)
 	(wire
 		(pts
@@ -9224,6 +8974,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 63.5) (xy 85.09 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfeb96e5-1e2c-4101-a216-24d1564cbbc7")
+	)
+	(wire
+		(pts
 			(xy 66.04 147.32) (xy 66.04 153.67)
 		)
 		(stroke
@@ -9284,16 +9044,6 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 115.57) (xy 480.06 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d622c97a-b21d-4652-a486-3c86b5f03f7f")
-	)
-	(wire
-		(pts
 			(xy 149.86 93.98) (xy 149.86 92.71)
 		)
 		(stroke
@@ -9321,16 +9071,6 @@
 			(type default)
 		)
 		(uuid "daa7adc1-afdb-427b-946a-51009eb4c380")
-	)
-	(wire
-		(pts
-			(xy 342.9 91.44) (xy 349.25 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc2900fa-4f5f-4082-a256-60ccad8b96e3")
 	)
 	(wire
 		(pts
@@ -9424,7 +9164,7 @@
 	)
 	(wire
 		(pts
-			(xy 480.06 115.57) (xy 504.19 115.57)
+			(xy 459.74 115.57) (xy 480.06 115.57)
 		)
 		(stroke
 			(width 0)
@@ -30523,7 +30263,7 @@
 		(uuid "42ddf3bf-76d6-4276-8a78-be526a227683")
 	)
 	(label "CB3"
-		(at 471.17 110.49 0)
+		(at 468.63 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -30533,7 +30273,7 @@
 		(uuid "4c81e52d-6db3-47ae-a402-e361f3c49a48")
 	)
 	(label "CB1"
-		(at 477.52 85.09 0)
+		(at 474.98 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -30543,7 +30283,7 @@
 		(uuid "54f4ef00-f020-4b4f-bc97-784a3d336c88")
 	)
 	(label "D_on"
-		(at 349.25 91.44 180)
+		(at 350.52 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -30733,7 +30473,7 @@
 		(uuid "e7d7c17e-12e1-4938-bdee-dfbdbf4c406b")
 	)
 	(label "CB2"
-		(at 477.52 99.06 0)
+		(at 474.98 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32106,7 +31846,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2074598"
 			(at 93.98 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34210,6 +33950,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 483.87 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47635d3e-9f00-42e5-968b-8b4b3ecd48bd")
+		(property "Reference" "Q8"
+			(at 490.22 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 490.22 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 488.95 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 488.95 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 483.87 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa4fdd61-e214-4ee9-a3d3-dee295e10ad9")
+		)
+		(pin "3"
+			(uuid "6c5376c5-2bba-4142-bc41-5ca8998b0de4")
+		)
+		(pin "2"
+			(uuid "b04f5680-41e2-4c6f-9650-c1f6b1ea361d")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 175.26 50.8 90)
 		(unit 1)
@@ -34512,6 +34340,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 340.36 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "540dc6f1-3d78-4b38-b918-304cdf7ef119")
+		(property "Reference" "Q11"
+			(at 334.01 92.7101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 334.01 90.1701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 335.28 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 335.28 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3b960cf-450d-4c0f-91bd-0f50d20d46c2")
+		)
+		(pin "3"
+			(uuid "d1994038-b460-4206-af88-0439a1c1462a")
+		)
+		(pin "2"
+			(uuid "2b2f8e00-812e-4d39-9267-bf90b0e0765c")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 73.66 158.75 0)
 		(mirror y)
@@ -34709,6 +34625,93 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 85.09 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "576678c3-1ec7-41d4-a7e8-192c545dbcef")
+		(property "Reference" "Q13"
+			(at 81.026 51.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 83.566 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 86.995 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 88.9 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 85.09 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "becce416-b268-494a-9d86-fe8f95ff4661")
+		)
+		(pin "3"
+			(uuid "30a50044-d52f-4d64-825a-6c2f63e3771c")
+		)
+		(pin "2"
+			(uuid "4a5c5b01-eb7d-4827-820e-97c4af8bc871")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q13")
 					(unit 1)
 				)
 			)
@@ -35491,7 +35494,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2441256"
 			(at 68.58 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -35965,124 +35968,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "#PWR040")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:HSS3008")
-		(at 478.79 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "72270295-b65b-4bbf-95bc-5956b874ac75")
-		(property "Reference" "Q11"
-			(at 485.14 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HSS3008"
-			(at 485.14 111.7599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-			(at 478.79 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-			(at 478.79 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 478.79 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HUASHUO(华朔)"
-			(at 478.79 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSS3008"
-			(at 478.79 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C51025825"
-			(at 478.79 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c34336e-e5a3-415b-964d-bb676fdf93f4")
-		)
-		(pin "3"
-			(uuid "c2afcd7a-5248-438a-a744-9333a3362176")
-		)
-		(pin "2"
-			(uuid "da951f23-e9cf-4d24-a312-a4e1210819d2")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q11")
 					(unit 1)
 				)
 			)
@@ -36653,6 +36538,94 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 477.52 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "811727f5-0578-4004-aa1f-7db297db9b58")
+		(property "Reference" "Q10"
+			(at 483.87 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 483.87 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 482.6 112.395 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 482.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 477.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb04be7c-6d94-40bb-89e7-5deddd22bb94")
+		)
+		(pin "3"
+			(uuid "fdeebb74-9a74-4234-8d54-cd063485a353")
+		)
+		(pin "2"
+			(uuid "4dc71256-6611-4b0a-a839-c56348c8c0b8")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q10")
 					(unit 1)
 				)
 			)
@@ -37996,124 +37969,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:HSS3008")
-		(at 339.09 91.44 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9af0d396-fff1-444f-a8f9-d9b8e583f31d")
-		(property "Reference" "Q9"
-			(at 332.74 92.7101 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HSS3008"
-			(at 332.74 90.1701 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-			(at 339.09 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-			(at 339.09 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 339.09 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HUASHUO(华朔)"
-			(at 339.09 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSS3008"
-			(at 339.09 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C51025825"
-			(at 339.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39609125-d91c-4718-abbf-af5c5b1393c6")
-		)
-		(pin "3"
-			(uuid "d33c1dbe-3261-4591-a348-12508bcedaaa")
-		)
-		(pin "2"
-			(uuid "4f85271b-b563-41ad-973e-9767b5bff828")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q9")
 					(unit 1)
 				)
 			)
@@ -40744,6 +40599,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 483.87 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbdc9cd2-64c6-4fd4-b547-79bca0d84697")
+		(property "Reference" "Q6"
+			(at 490.22 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 490.22 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 488.95 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 488.95 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 483.87 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5c69718-b45f-4e10-bb17-28a59089e64d")
+		)
+		(pin "3"
+			(uuid "9999271f-e2c5-4e8f-ac03-4105127a1045")
+		)
+		(pin "2"
+			(uuid "c2c6d99a-f421-4ba8-a638-3038db5094de")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 78.74 275.59 90)
 		(unit 1)
@@ -40824,7 +40767,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 478.79 104.14 90)
+		(at 474.98 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40834,7 +40777,7 @@
 		(dnp no)
 		(uuid "dcb415ff-46dc-493c-945d-916b5bc7bc4f")
 		(property "Reference" "R44"
-			(at 478.79 104.14 90)
+			(at 474.98 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40844,7 +40787,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 478.79 102.108 90)
+			(at 474.98 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40854,7 +40797,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 478.79 105.918 90)
+			(at 474.98 104.648 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40865,7 +40808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 478.79 104.14 0)
+			(at 474.98 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40876,7 +40819,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 478.79 104.14 0)
+			(at 474.98 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40887,7 +40830,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 478.79 104.14 90)
+			(at 474.98 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40898,7 +40841,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 478.79 104.14 90)
+			(at 474.98 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40909,7 +40852,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 478.79 104.14 90)
+			(at 474.98 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42051,124 +41994,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BMS_Components_JLC:HSS3008")
-		(at 485.14 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f3eca5f5-7a5c-4660-ab4f-df2d66b17521")
-		(property "Reference" "Q10"
-			(at 491.49 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HSS3008"
-			(at 491.49 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-			(at 485.14 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-			(at 485.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 485.14 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HUASHUO(华朔)"
-			(at 485.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSS3008"
-			(at 485.14 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C51025825"
-			(at 485.14 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "77c337aa-a97a-4ae6-bbc7-c8cb385e94e0")
-		)
-		(pin "3"
-			(uuid "1143dcb0-dd56-415f-9e6f-d6c26d6c5712")
-		)
-		(pin "2"
-			(uuid "1dc80086-f8bd-4c00-88ea-ac4cb3104df7")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 100.33 252.73 270)
 		(unit 1)
@@ -42354,121 +42179,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "R64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:HSS3008")
-		(at 85.09 57.15 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f99bf045-3606-408d-be1c-5cb57d5318ba")
-		(property "Reference" "Q2"
-			(at 79.248 54.102 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HSS3008"
-			(at 79.756 51.816 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-			(at 97.79 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-			(at 100.33 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 85.09 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HUASHUO(华朔)"
-			(at 102.87 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSS3008"
-			(at 105.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C51025825"
-			(at 107.95 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e126d26-4461-4d3e-be32-f89c4c5d7817")
-		)
-		(pin "3"
-			(uuid "1b3fdce4-e613-4680-9f66-84340b2279b3")
-		)
-		(pin "2"
-			(uuid "b4127ad9-fb8f-4118-b2f3-ff158badeebe")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -42776,124 +42486,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BMS_Components_JLC:HSS3008")
-		(at 485.14 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fc77b9c0-6516-4aa4-a024-838b218c454b")
-		(property "Reference" "Q8"
-			(at 491.49 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HSS3008"
-			(at 491.49 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "BMS_Components_JLC:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-			(at 485.14 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C51025825.pdf"
-			(at 485.14 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 485.14 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HUASHUO(华朔)"
-			(at 485.14 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSS3008"
-			(at 485.14 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C51025825"
-			(at 485.14 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "914cacab-b3a6-4b21-ba27-3c153217b2e2")
-		)
-		(pin "3"
-			(uuid "07fb03d9-24da-42b9-9c12-35de6f2f13a5")
-		)
-		(pin "2"
-			(uuid "f396e962-1e32-4362-bb3a-f106ff1195d8")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/3281f8b8-f9b3-4f29-933c-5d0b1d830ef9"
-					(reference "Q8")
 					(unit 1)
 				)
 			)

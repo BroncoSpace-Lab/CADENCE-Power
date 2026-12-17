@@ -9254,6 +9254,30 @@
 			)
 		)
 	)
+	(global_label "VDDD"
+		(shape input)
+		(at 185.42 214.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a37c534-9704-4dc5-8772-6b90f67f04b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.3038 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "VBUS"
 		(shape input)
 		(at 154.94 212.09 90)
@@ -12777,6 +12801,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 124.46 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12a74946-0dbf-4d78-9bbb-0fb3516709d5")
 		)
@@ -13320,6 +13355,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 85.09 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85bba562-c6ba-4ad4-b682-e63bd43d8462")
 		)
@@ -13646,83 +13692,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
 					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 185.42 214.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "715eb8f5-58d0-45e4-9af6-1d77ecee81e8")
-		(property "Reference" "#PWR063"
-			(at 185.42 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 181.61 212.598 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 185.42 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b341c49-987b-4cb9-b88a-e5e97e8245a8")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
-					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -16212,7 +16181,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 64.4652 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -16324,7 +16293,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54824981"
 			(at 71.12 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -17352,8 +17321,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
-			(at 179.832 219.71 0)
+		(property "Value" "49.9k"
+			(at 178.816 219.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
