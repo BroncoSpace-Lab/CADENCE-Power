@@ -589,6 +589,16 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "Solar Charger",
+        "pcb_color": "rgb(255, 135, 139)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -599,7 +609,41 @@
       "Solar Power": "rgb(0, 10, 255)",
       "UNREG": "rgb(241, 0, 255)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/Power/SW": [
+        "Solar Charger"
+      ],
+      "/Power/sens": [
+        "Solar Charger"
+      ],
+      "CHG'": [
+        "Solar Charger"
+      ],
+      "Cell 1+": [
+        "Solar Charger"
+      ],
+      "FAULT'": [
+        "Solar Charger"
+      ],
+      "Net-(D1-K)": [
+        "Solar Charger"
+      ],
+      "Net-(D4-K)": [
+        "Solar Charger"
+      ],
+      "Net-(U1-V_{FB})": [
+        "Solar Charger"
+      ],
+      "Net-(U1-V_{IN_REG})": [
+        "Solar Charger"
+      ],
+      "V_mppt_i": [
+        "Solar Charger"
+      ],
+      "V_mppt_o": [
+        "Solar Charger"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
