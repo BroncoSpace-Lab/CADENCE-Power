@@ -3602,8 +3602,8 @@
 		(uuid "3d3f2f45-d23b-4322-a04d-37a2d81f7f36")
 	)
 	(rectangle
-		(start 46.736 60.706)
-		(end 55.626 63.246)
+		(start 49.276 66.421)
+		(end 58.166 68.961)
 		(stroke
 			(width 0)
 			(type default)
@@ -3626,7 +3626,7 @@
 		(uuid "4892b4a2-4da0-4fd4-b2be-7fc1b5c90189")
 	)
 	(rectangle
-		(start 20.32 46.99)
+		(start 20.32 27.305)
 		(end 63.5 85.09)
 		(stroke
 			(width 0)
@@ -4111,7 +4111,7 @@
 	)
 	(text "Power Inputs"
 		(exclude_from_sim no)
-		(at 39.624 49.022 0)
+		(at 42.926 25.908 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4283,7 +4283,7 @@
 	)
 	(text "Vd=0.5V"
 		(exclude_from_sim no)
-		(at 46.99 62.23 0)
+		(at 49.53 67.945 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4611,6 +4611,12 @@
 		(uuid "1d86f571-b410-43d4-8c58-93661cd41363")
 	)
 	(junction
+		(at 59.69 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2487c8ac-b609-404d-bcfe-78e498deae1d")
+	)
+	(junction
 		(at 146.05 356.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4671,12 +4677,6 @@
 		(uuid "5a9dee89-10ed-42b7-84ce-42bc705d41f0")
 	)
 	(junction
-		(at 68.58 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ac3b7dc-3db4-4dcf-bb31-8b43fbadee86")
-	)
-	(junction
 		(at 238.76 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4713,6 +4713,12 @@
 		(uuid "7dd57185-32a9-4fe6-9162-300c1df65f5c")
 	)
 	(junction
+		(at 59.69 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ecf8f69-19bf-49cc-82e2-3cd12842cada")
+	)
+	(junction
 		(at 81.28 312.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4735,6 +4741,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c77ec17-9fe0-4a52-8254-b7310ccedc4c")
+	)
+	(junction
+		(at 59.69 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cd9c5a6-fe31-43d8-a776-68e3e55b37b0")
+	)
+	(junction
+		(at 72.39 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "917eb191-d473-4926-af9b-fe19de72f024")
 	)
 	(junction
 		(at 227.33 74.93)
@@ -4821,6 +4839,12 @@
 		(uuid "bca48d69-4349-4c44-a257-7a1227087991")
 	)
 	(junction
+		(at 59.69 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfdd0971-717f-44ac-a8b0-7f73946c6237")
+	)
+	(junction
 		(at 146.05 354.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4855,12 +4879,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d814bbed-332c-421d-bf97-f790a714683f")
-	)
-	(junction
-		(at 59.69 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d934f8d8-7b9f-479d-b62b-4ecfe44033b7")
 	)
 	(junction
 		(at 219.71 351.79)
@@ -5142,7 +5160,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 85.09) (xy 68.58 69.85)
+			(xy 72.39 85.09) (xy 72.39 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5362,7 +5380,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 69.85) (xy 68.58 69.85)
+			(xy 59.69 69.85) (xy 72.39 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5442,7 +5460,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 69.85) (xy 59.69 69.85)
+			(xy 43.18 80.01) (xy 59.69 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5489,6 +5507,16 @@
 			(type default)
 		)
 		(uuid "53bf70e2-09be-46ca-8c91-46ea165de7a2")
+	)
+	(wire
+		(pts
+			(xy 72.39 69.85) (xy 80.01 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a25a44-cf58-4880-8ac6-5ae2f1e90665")
 	)
 	(wire
 		(pts
@@ -5579,16 +5607,6 @@
 			(type default)
 		)
 		(uuid "5fe01188-59a1-421f-a4cd-1f91b4ed4ad6")
-	)
-	(wire
-		(pts
-			(xy 43.18 81.28) (xy 59.69 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6027a0d9-98e2-4d50-82bb-54a31cbddd4d")
 	)
 	(wire
 		(pts
@@ -5712,6 +5730,26 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 50.8) (xy 59.69 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e19402-9dee-42de-8348-4a0e988eee74")
+	)
+	(wire
+		(pts
+			(xy 59.69 59.69) (xy 59.69 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a05462d-65b8-4783-afda-00648021f086")
+	)
+	(wire
+		(pts
 			(xy 189.23 351.79) (xy 210.82 351.79)
 		)
 		(stroke
@@ -5799,6 +5837,16 @@
 			(type default)
 		)
 		(uuid "88a77719-2ec9-4879-a600-b4abb3dcbbe6")
+	)
+	(wire
+		(pts
+			(xy 43.18 33.02) (xy 59.69 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f0ab4f-187d-4724-ae2c-71aa9300bd72")
 	)
 	(wire
 		(pts
@@ -5932,6 +5980,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 59.69) (xy 59.69 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cdae90b-a6de-44e4-bcb8-0c71cecec411")
+	)
+	(wire
+		(pts
 			(xy 138.43 57.15) (xy 138.43 58.42)
 		)
 		(stroke
@@ -6009,6 +6067,16 @@
 			(type default)
 		)
 		(uuid "a88dc757-ae14-427b-9860-3abfd365d8b1")
+	)
+	(wire
+		(pts
+			(xy 59.69 41.91) (xy 43.18 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa9d8901-d736-4fde-b6e8-a53b703574c0")
 	)
 	(wire
 		(pts
@@ -6102,16 +6170,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 57.15) (xy 59.69 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4351abe-2db5-4d00-a6d3-23db0eabe3a4")
-	)
-	(wire
-		(pts
 			(xy 154.94 77.47) (xy 154.94 72.39)
 		)
 		(stroke
@@ -6169,16 +6227,6 @@
 			(type default)
 		)
 		(uuid "bc1cc598-2e40-47ee-a120-3d9b960a9642")
-	)
-	(wire
-		(pts
-			(xy 68.58 69.85) (xy 80.01 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd81df11-ab36-42af-a02b-3ecdf74c06f4")
 	)
 	(wire
 		(pts
@@ -6309,6 +6357,16 @@
 			(type default)
 		)
 		(uuid "cae2be00-84a8-43a8-a470-71155ac7e4ce")
+	)
+	(wire
+		(pts
+			(xy 59.69 80.01) (xy 59.69 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc30e3a5-e2cc-41a9-b7d0-66182f6fd566")
 	)
 	(wire
 		(pts
@@ -6472,6 +6530,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 50.8) (xy 43.18 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e54ac652-1022-461d-9468-9381215a4246")
+	)
+	(wire
+		(pts
 			(xy 196.85 82.55) (xy 218.44 82.55)
 		)
 		(stroke
@@ -6479,6 +6547,26 @@
 			(type default)
 		)
 		(uuid "e5718f36-7eca-456e-a289-6e67ff74bcfa")
+	)
+	(wire
+		(pts
+			(xy 59.69 33.02) (xy 59.69 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b4af24-c8f2-43c7-a1ff-ecf6fa957b40")
+	)
+	(wire
+		(pts
+			(xy 43.18 59.69) (xy 59.69 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5cb08a0-6895-448b-a0ec-4fefb4034776")
 	)
 	(wire
 		(pts
@@ -6492,7 +6580,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 57.15) (xy 59.69 57.15)
+			(xy 43.18 69.85) (xy 59.69 69.85)
 		)
 		(stroke
 			(width 0)
@@ -6509,16 +6597,6 @@
 			(type default)
 		)
 		(uuid "eb9302c9-552f-4443-8e85-703c8233624a")
-	)
-	(wire
-		(pts
-			(xy 59.69 69.85) (xy 59.69 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebbcb7e7-d561-48d1-be27-3bc1a6bda1c6")
 	)
 	(wire
 		(pts
@@ -34844,7 +34922,7 @@
 	)
 	(global_label "USB_PWR"
 		(shape input)
-		(at 35.56 57.15 180)
+		(at 35.56 69.85 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -34854,7 +34932,7 @@
 		)
 		(uuid "057fe582-c041-47c1-83b1-b75c6416caaa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.8058 57.15 0)
+			(at 23.8058 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34916,7 +34994,7 @@
 	)
 	(global_label "TEST_PWR"
 		(shape input)
-		(at 35.56 69.85 180)
+		(at 35.56 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -34926,7 +35004,55 @@
 		)
 		(uuid "2ff3f748-29e2-4c61-87e4-5ce6918cace4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.3221 69.85 0)
+			(at 23.3221 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Solar3+"
+		(shape input)
+		(at 35.56 50.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b12670f-edd2-4297-859a-130861abbc82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.834 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Solar4+"
+		(shape input)
+		(at 35.56 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4fcaec90-c941-4db7-a895-dc177556d878")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.834 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34962,6 +35088,30 @@
 			)
 		)
 	)
+	(global_label "Solar1+"
+		(shape input)
+		(at 35.56 33.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "56abf3d1-3e34-4e7f-b183-91fea64abe1d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.834 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "UNREG"
 		(shape input)
 		(at 45.72 312.42 180)
@@ -34975,6 +35125,30 @@
 		(uuid "6bc06070-d661-4c29-a53d-3aa5b63878f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 36.3848 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Solar2+"
+		(shape input)
+		(at 35.56 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a759c3ef-ca78-43df-9b1e-8ea5ea9d9242")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.834 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35047,30 +35221,6 @@
 		(uuid "c82f92a9-46a6-4c83-9fe1-a86bdc5878d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 116.6366 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "Solar Power"
-		(shape input)
-		(at 35.56 81.28 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d0c7c79a-d8a8-42a9-a16b-9f3a73966876")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 21.024 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35179,7 +35329,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 68.58 69.85 0)
+		(at 72.39 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35188,7 +35338,7 @@
 		)
 		(uuid "1fb4a1a6-ac21-4943-9b05-c47581f74809")
 		(property "Net Class" "Solar Charger"
-			(at 66.548 63.246 0)
+			(at 70.358 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35199,7 +35349,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at 100.33 67.31 0)
+			(at 104.14 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36986,6 +37136,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 39.37 33.02 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "194d80d4-99d0-4512-bd70-7606068691e8")
+		(property "Reference" "D21"
+			(at 39.37 28.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 39.624 30.226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 39.37 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 39.37 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 39.37 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "613994e0-ff54-42c4-8afa-624e2897af6a")
+		)
+		(pin "2"
+			(uuid "4f43695b-dfab-48d4-9791-e3883b94f8b7")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BMS_Components_JLC:1SMA4732AG")
 		(at 218.44 73.66 180)
 		(unit 1)
@@ -37405,7 +37634,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 100.33 0)
+		(at 72.39 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37416,7 +37645,7 @@
 		(fields_autoplaced yes)
 		(uuid "253a4bb1-e3da-4e90-810b-b6453b1f2c1b")
 		(property "Reference" "#PWR011"
-			(at 68.58 106.68 0)
+			(at 72.39 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37427,7 +37656,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 105.41 0)
+			(at 72.39 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37437,7 +37666,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37448,7 +37677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37459,7 +37688,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38394,7 +38623,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TVS2700DRV")
-		(at 68.58 92.71 0)
+		(at 72.39 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38405,7 +38634,7 @@
 		(fields_autoplaced yes)
 		(uuid "3eaf99f2-c85c-44e9-b39d-4494e8d4d744")
 		(property "Reference" "U2"
-			(at 72.39 91.4399 0)
+			(at 76.2 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38416,7 +38645,7 @@
 			)
 		)
 		(property "Value" "TVS2700DRV"
-			(at 72.39 93.9799 0)
+			(at 76.2 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38427,7 +38656,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
-			(at 73.66 101.6 0)
+			(at 77.47 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38438,7 +38667,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs2700.pdf"
-			(at 66.04 92.71 0)
+			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38449,7 +38678,7 @@
 			)
 		)
 		(property "Description" "Flat-Clamp Surge Protection Device. 27Vrwm, WSON-6"
-			(at 68.58 92.71 0)
+			(at 72.39 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40179,6 +40408,85 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 39.37 59.69 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78836f15-ad72-422a-9db0-0f825822bb12")
+		(property "Reference" "D6"
+			(at 39.624 54.356 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 39.624 56.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 39.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 39.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 39.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b05a44f3-bba2-4c07-882b-b06ddeafee0b")
+		)
+		(pin "2"
+			(uuid "38d964e7-4f2f-4ec5-a2fe-9ae795abe45c")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -42077,6 +42385,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 39.37 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c378e815-a935-4f7b-af27-20fef6281853")
+		(property "Reference" "D18"
+			(at 39.624 45.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 39.624 48.006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 39.37 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 39.37 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 39.37 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9350bf7-d884-4bb5-b113-c70407f7476a")
+		)
+		(pin "2"
+			(uuid "eefc448d-85ec-4225-818b-514134aa5d2d")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 81.28 320.04 0)
 		(unit 1)
@@ -42191,6 +42578,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 39.37 41.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c42a2bc3-94e4-4454-ba87-5f93a7c3169a")
+		(property "Reference" "D20"
+			(at 39.624 36.576 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky 40v"
+			(at 39.624 39.116 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 39.37 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
+			(at 39.37 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 39.37 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f47624e-421f-4a7a-ba09-049ac76a5e92")
+		)
+		(pin "2"
+			(uuid "991ee5a8-e2b2-4681-8199-25fe01f3977a")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 118.11 322.58 0)
 		(unit 1)
@@ -42263,85 +42729,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 39.37 81.28 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cf05bdc1-8703-434f-bdd6-f397095ae927")
-		(property "Reference" "D6"
-			(at 39.624 75.946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D_Schottky 40v"
-			(at 39.624 78.486 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b4016a10-f897-4dae-80ed-ea8db330b7a5")
-		)
-		(pin "2"
-			(uuid "0b5883c0-df51-4eb1-8bcb-572c88df5774")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/f4fcff51-0cdb-4e70-aba0-d567fd3e6a03"
-					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -42809,7 +43196,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 39.37 69.85 180)
+		(at 39.37 80.01 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42819,7 +43206,7 @@
 		(dnp no)
 		(uuid "e7e98484-c0d4-4e04-8614-81e9116354c8")
 		(property "Reference" "D3"
-			(at 39.624 64.262 0)
+			(at 39.624 74.422 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42829,7 +43216,7 @@
 			)
 		)
 		(property "Value" "D_Schottky 40v"
-			(at 39.624 66.802 0)
+			(at 39.624 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42839,7 +43226,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 39.37 69.85 0)
+			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42850,7 +43237,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
-			(at 39.37 69.85 0)
+			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42861,7 +43248,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 39.37 69.85 0)
+			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43078,7 +43465,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 39.37 57.15 180)
+		(at 39.37 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43088,7 +43475,7 @@
 		(dnp no)
 		(uuid "f35e8ddc-e06c-44ea-bfeb-99dc4c7a0b8f")
 		(property "Reference" "D1"
-			(at 40.132 51.816 0)
+			(at 40.132 64.516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43098,7 +43485,7 @@
 			)
 		)
 		(property "Value" "D_Schottky 40v"
-			(at 40.132 54.356 0)
+			(at 40.132 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43108,7 +43495,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 39.37 57.15 0)
+			(at 39.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43119,7 +43506,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS34/C8678"
-			(at 39.37 57.15 0)
+			(at 39.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43130,7 +43517,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 39.37 57.15 0)
+			(at 39.37 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
