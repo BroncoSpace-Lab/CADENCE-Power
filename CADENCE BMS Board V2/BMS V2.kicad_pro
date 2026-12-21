@@ -606,7 +606,6 @@
     },
     "net_colors": {
       "Cell 1+": "rgb(255, 153, 1)",
-      "Solar Power": "rgb(0, 10, 255)",
       "UNREG": "rgb(241, 0, 255)"
     },
     "netclass_assignments": {
