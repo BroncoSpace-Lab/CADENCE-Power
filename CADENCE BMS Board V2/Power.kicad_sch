@@ -35267,7 +35267,7 @@
 			(justify left bottom)
 		)
 		(uuid "0357ace1-52ee-4ff4-8af7-2ad1f333ea4b")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 197.358 65.786 0)
 			(hide yes)
 			(show_name no)
@@ -35302,7 +35302,7 @@
 			(justify left bottom)
 		)
 		(uuid "17ff6f82-9e22-441b-91e3-cf4eb029e8a1")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 198.628 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -35337,7 +35337,7 @@
 			(justify left bottom)
 		)
 		(uuid "1fb4a1a6-ac21-4943-9b05-c47581f74809")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 70.358 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35371,7 +35371,7 @@
 			(justify left bottom)
 		)
 		(uuid "24493239-51fa-4963-a95c-dec0f52291e5")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 206.248 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35405,7 +35405,7 @@
 			(justify left bottom)
 		)
 		(uuid "7d87e16e-2c59-4bf5-9576-625a75df7300")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 143.256 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35439,7 +35439,7 @@
 			(justify left bottom)
 		)
 		(uuid "82e9cf83-6630-4274-9626-18deec81092d")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 104.14 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35473,7 +35473,7 @@
 			(justify left bottom)
 		)
 		(uuid "8ed6c358-3133-49c4-970d-b057470b63ac")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 150.876 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35507,7 +35507,7 @@
 			(justify left bottom)
 		)
 		(uuid "a04109fc-b686-465f-8f0e-a03204d8709e")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 152.908 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35541,7 +35541,7 @@
 			(justify left bottom)
 		)
 		(uuid "c75e7f89-798e-4676-a044-74868f078063")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 202.438 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -35576,7 +35576,7 @@
 			(justify left bottom)
 		)
 		(uuid "d4241088-9b7d-42f8-bebb-71399206a359")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 202.438 83.566 0)
 			(hide yes)
 			(show_name no)
@@ -35611,7 +35611,7 @@
 			(justify right bottom)
 		)
 		(uuid "e613574e-a2c9-442e-8523-d321c9d02843")
-		(property "Netclass" "Solar Charger"
+		(property "Net Class" "Solar Charger"
 			(at 169.164 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35665,7 +35665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 227.6348 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -36976,7 +36976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.7448 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -39435,7 +39435,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 217.4748 322.58 0)
 			(hide yes)
 			(show_name no)
