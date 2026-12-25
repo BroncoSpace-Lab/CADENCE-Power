@@ -1,0 +1,2557 @@
+{
+  "version": 1,
+  "generations": [
+    {
+      "generation_id": "54ae31a3442fcee07eab0f808e461967b799d1043498a67bd8c48fda86c920bd",
+      "database": "jlcpcb/project.db",
+      "source_digests": [
+        "182c29d572cd2d4514ada965fd8c6b5f18f9158059e1a88808c97d60ab98d69e"
+      ],
+      "observations": [
+        {
+          "board_name": "CADENCE Inhibit System Test Board.kicad_pcb",
+          "rows": [
+            {
+              "reference": "R9",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "0991ec3a-0823-46f9-be4c-1aeb39773409"
+              ],
+              "identity": [
+                "R9",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C9",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "09cba635-3dfa-4401-ac3a-d99347375aef"
+              ],
+              "identity": [
+                "C9",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J11",
+              "legacy_value": "C19272845",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "0f50acaf-2e4b-40be-a916-6a21e43c1625"
+              ],
+              "identity": [
+                "J11",
+                "Conn_01x02",
+                "JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+                true,
+                true
+              ],
+              "reason": "historical tuple is obsolete for the current board",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "0fbb623a-92d4-4c8f-889f-7bfe2a69ba70"
+              ],
+              "identity": [
+                "TP1",
+                "VSS",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "IC2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "15543b3e-507c-4d0c-b55a-eaac4a4de1b1"
+              ],
+              "identity": [
+                "IC2",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J5",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "1c8f45ff-de03-4c7c-bfbc-b5fb687b9627"
+              ],
+              "identity": [
+                "J5",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J9",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "223b85f5-6b63-4064-8757-7cea5fed0221"
+              ],
+              "identity": [
+                "J9",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R2",
+              "legacy_value": "C25600",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "29a697d1-e05b-4ff8-a3b6-cb01e9ad2f1a"
+              ],
+              "identity": [
+                "R2",
+                "47k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "2f841720-4a70-490d-acff-22baced11c13"
+              ],
+              "identity": [
+                "TP2",
+                "EN",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J2",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "38f1868a-aa4a-4e84-bfb6-72c0a5b11ffb"
+              ],
+              "identity": [
+                "J2",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "IC1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "3b15048c-d83e-4ceb-95c9-5bf9f8acfe88"
+              ],
+              "identity": [
+                "IC1",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C4",
+              "legacy_value": "C98192",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "3b76e836-43e1-4366-a652-17de570c0889"
+              ],
+              "identity": [
+                "C4",
+                "4.7uF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP6",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "4252a50b-35e1-4391-bd46-e58213be6f4e"
+              ],
+              "identity": [
+                "TP6",
+                "Cell 3-",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "U1",
+              "legacy_value": "C461590",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "42ce4de1-7f23-40ff-838d-2960110a4f4e"
+              ],
+              "identity": [
+                "U1",
+                "MIC4427YM-TR",
+                "SOIC-8_M_MCH",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "U2",
+              "legacy_value": "C461590",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "433d8f24-4f44-401f-a476-a3a48392b4b6"
+              ],
+              "identity": [
+                "U2",
+                "MIC4427YM-TR",
+                "SOIC-8_M_MCH",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R6",
+              "legacy_value": "C17900",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "57989d88-2c87-4439-9361-8be098eac7f4"
+              ],
+              "identity": [
+                "R6",
+                "100k",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "historical tuple is obsolete for the current board",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C2",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "588abe20-ed93-4022-8103-945bddb500a6"
+              ],
+              "identity": [
+                "C2",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C8",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "5964ccb2-9a1e-4111-8967-f4997ed58397"
+              ],
+              "identity": [
+                "C8",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "5b069376-8b69-4feb-a759-0196cc00a426"
+              ],
+              "identity": [
+                "Q5",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D3",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "5cedc4bc-0e96-4168-9e1a-e27cee3895d0"
+              ],
+              "identity": [
+                "D3",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R7",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "6207e4be-7d01-4b03-99e1-0a21726b49f8"
+              ],
+              "identity": [
+                "R7",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "62c074b8-0473-429d-b412-e0f9d977fb5e"
+              ],
+              "identity": [
+                "Q1",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R4",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "64cfa509-0785-4a03-b49d-544a2b816836"
+              ],
+              "identity": [
+                "R4",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP9",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [],
+              "identity": [
+                "TP9",
+                "V_mppt_i",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q6",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "67211a0c-4c19-4c5c-bba8-0a258c52c1e7"
+              ],
+              "identity": [
+                "Q6",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C10",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "6b3a17af-8294-4d06-8e8c-8ee4e064bcb0"
+              ],
+              "identity": [
+                "C10",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D5",
+              "legacy_value": "C151442",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "7034919e-ecdc-4c78-acd1-ac7211f14573"
+              ],
+              "identity": [
+                "D5",
+                "1N5711WS-7-F",
+                "D_SOD-323",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R5",
+              "legacy_value": "C23153",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "73c83474-0e71-4af2-a2d2-2e646d7e30ee"
+              ],
+              "identity": [
+                "R5",
+                "39k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R3",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "78b26491-9f12-4883-8c1d-0500a1d12a0a"
+              ],
+              "identity": [
+                "R3",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "IC5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "78c0fabc-5324-4cfe-9210-a5aa5bd2f6d3"
+              ],
+              "identity": [
+                "IC5",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D4",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "85bd0257-2e44-404c-9643-3fa159af7010"
+              ],
+              "identity": [
+                "D4",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "85c029b9-9864-4ab0-ae3c-ecf0c60aa4c2"
+              ],
+              "identity": [
+                "TP4",
+                "Voltage Level",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R10",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "89770e57-7ee5-4cf4-9cd6-8754f4faeb83"
+              ],
+              "identity": [
+                "R10",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP8",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "669ece00-f539-4deb-8441-1958b6b9fcd9"
+              ],
+              "identity": [
+                "TP8",
+                "V_mppt_o",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R11",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "8f6de896-34b8-4b2e-8c98-a4b56cd8660a"
+              ],
+              "identity": [
+                "R11",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D2",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "8faca3dc-eea5-4757-9220-c573b254366c"
+              ],
+              "identity": [
+                "D2",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J6",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "9387b34b-c6ec-4b97-ab55-f7d252dcb236"
+              ],
+              "identity": [
+                "J6",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R8",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "9602e5ee-3b34-42d7-94a1-2f1e24ddcdc0"
+              ],
+              "identity": [
+                "R8",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "970bf161-9ad7-4bde-b442-f23c7ee61371"
+              ],
+              "identity": [
+                "TP5",
+                "UNREG",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J10",
+              "legacy_value": "C594232",
+              "native_value": "C594232",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "97d9645f-6214-4e33-9992-e39b69ccc11d"
+              ],
+              "identity": [
+                "J10",
+                "Conn_01x04",
+                "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C6",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "98510a49-7a41-411c-9877-50cdeced3bac"
+              ],
+              "identity": [
+                "C6",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "IC3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "a658b0c0-3dd9-4a5c-8657-7d1abeae931e"
+              ],
+              "identity": [
+                "IC3",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "a7b5d248-1eef-412b-88e5-e19f475b9e64"
+              ],
+              "identity": [
+                "J3",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "IC4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "aae62f5c-e731-49ae-8f53-21b316fc8cda"
+              ],
+              "identity": [
+                "IC4",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "b0623253-aa59-48c5-af51-b3e5757ce958"
+              ],
+              "identity": [
+                "J1",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "b6979dce-ea89-4203-96d0-0a4889c61831"
+              ],
+              "identity": [
+                "Q3",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C25600",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "b8976bde-53ae-4af5-8dd4-a815ec7239dd"
+              ],
+              "identity": [
+                "R1",
+                "47k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J4",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "bdfc324b-a132-4bdb-a979-584b3ac13d8e"
+              ],
+              "identity": [
+                "J4",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C7",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "c1f8ca9d-e37a-4052-87b4-7225ec9341eb"
+              ],
+              "identity": [
+                "C7",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C5",
+              "legacy_value": "C1710",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cb0e7fc4-0ea7-44d9-ba0b-459824450c09"
+              ],
+              "identity": [
+                "C5",
+                "10nF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cb2fc079-78c6-4735-bd52-3654ff81c431"
+              ],
+              "identity": [
+                "D1",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q7",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "ceef5cc4-3d50-44c4-bbbd-4fb3ff500962"
+              ],
+              "identity": [
+                "Q7",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "D6",
+              "legacy_value": "C151442",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cf2f970d-3a63-4693-90fa-989730e46d6d"
+              ],
+              "identity": [
+                "D6",
+                "1N5711WS-7-F",
+                "D_SOD-323",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J7",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "e0cd4d4e-ba24-40db-8d98-44daca74b41d"
+              ],
+              "identity": [
+                "J7",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "J8",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "e16a980d-ed89-43f5-b822-46f1a53167bd"
+              ],
+              "identity": [
+                "J8",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C3",
+              "legacy_value": "C98192",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "e525d38e-46ec-470c-94de-ebe4d8a128e4"
+              ],
+              "identity": [
+                "C3",
+                "4.7uF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "TP7",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "89c92b38-3fd6-4697-a557-b0b28f1abd04"
+              ],
+              "identity": [
+                "TP7",
+                "VSS",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "C1",
+              "legacy_value": "C1591",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "edf8638e-d93b-474b-a962-ae1d422c5c43"
+              ],
+              "identity": [
+                "C1",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "faee8f05-fd85-4f3b-8443-671bbd7f864e"
+              ],
+              "identity": [
+                "Q2",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "Q4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "fbc50911-bb2c-4351-8652-bfd1a307b588"
+              ],
+              "identity": [
+                "Q4",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "H4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "007b1e44-627a-4888-b67f-6bc21acf5fd9"
+              ],
+              "identity": [
+                "H4",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "H1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "1d786c9e-99da-4fbc-aac3-03415eb1410d"
+              ],
+              "identity": [
+                "H1",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "H3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "51662233-ed31-4e84-8538-fd96b3c1ce21"
+              ],
+              "identity": [
+                "H3",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "H2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "978d32ce-9438-41d4-8ce2-2fbf21d4d7a3"
+              ],
+              "identity": [
+                "H2",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "G***",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "0e2d5f94-0d82-4210-8d7e-c4058fd07c94",
+                "66551bc5-3bbd-4081-a2d8-1fe9ce00f215",
+                "88d14d16-ccff-4f1f-92d1-3e19287a90a1",
+                "9695d590-23c5-49d2-b700-d4064b8f1854",
+                "b09b62c2-3135-4a24-b623-846e0d9b0d51",
+                "cca2b738-db6e-4100-b197-e7e47d8d03ed",
+                "db99be61-b1cf-46df-a4b1-b7f59f97e1c6",
+                "cbde448b-9b8e-4d04-9e85-fd99573bf3f5"
+              ],
+              "identity": [
+                "G***",
+                "LOGO",
+                "LOGO",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            },
+            {
+              "reference": "GSE",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [],
+              "identity": [
+                "GSE",
+                "GSE",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798139794219357400
+            }
+          ]
+        },
+        {
+          "board_name": "CADENCE Inhibit System Test Board.kicad_pcb",
+          "rows": [
+            {
+              "reference": "R9",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "0991ec3a-0823-46f9-be4c-1aeb39773409"
+              ],
+              "identity": [
+                "R9",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C9",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "09cba635-3dfa-4401-ac3a-d99347375aef"
+              ],
+              "identity": [
+                "C9",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J11",
+              "legacy_value": "C19272845",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "0f50acaf-2e4b-40be-a916-6a21e43c1625"
+              ],
+              "identity": [
+                "J11",
+                "Conn_01x02",
+                "JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+                true,
+                true
+              ],
+              "reason": "historical tuple is obsolete for the current board"
+            },
+            {
+              "reference": "TP1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "0fbb623a-92d4-4c8f-889f-7bfe2a69ba70"
+              ],
+              "identity": [
+                "TP1",
+                "VSS",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "IC2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "15543b3e-507c-4d0c-b55a-eaac4a4de1b1"
+              ],
+              "identity": [
+                "IC2",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J5",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "1c8f45ff-de03-4c7c-bfbc-b5fb687b9627"
+              ],
+              "identity": [
+                "J5",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J9",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "223b85f5-6b63-4064-8757-7cea5fed0221"
+              ],
+              "identity": [
+                "J9",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R2",
+              "legacy_value": "C25600",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "29a697d1-e05b-4ff8-a3b6-cb01e9ad2f1a"
+              ],
+              "identity": [
+                "R2",
+                "47k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "2f841720-4a70-490d-acff-22baced11c13"
+              ],
+              "identity": [
+                "TP2",
+                "EN",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J2",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "38f1868a-aa4a-4e84-bfb6-72c0a5b11ffb"
+              ],
+              "identity": [
+                "J2",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "IC1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "3b15048c-d83e-4ceb-95c9-5bf9f8acfe88"
+              ],
+              "identity": [
+                "IC1",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "C4",
+              "legacy_value": "C98192",
+              "native_value": "C98192",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "3b76e836-43e1-4366-a652-17de570c0889"
+              ],
+              "identity": [
+                "C4",
+                "4.7uF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP6",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "4252a50b-35e1-4391-bd46-e58213be6f4e"
+              ],
+              "identity": [
+                "TP6",
+                "Cell 3-",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "U1",
+              "legacy_value": "C461590",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "42ce4de1-7f23-40ff-838d-2960110a4f4e"
+              ],
+              "identity": [
+                "U1",
+                "MIC4427YM-TR",
+                "SOIC-8_M_MCH",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "U2",
+              "legacy_value": "C461590",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "433d8f24-4f44-401f-a476-a3a48392b4b6"
+              ],
+              "identity": [
+                "U2",
+                "MIC4427YM-TR",
+                "SOIC-8_M_MCH",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R6",
+              "legacy_value": "C17900",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "57989d88-2c87-4439-9361-8be098eac7f4"
+              ],
+              "identity": [
+                "R6",
+                "100k",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "historical tuple is obsolete for the current board"
+            },
+            {
+              "reference": "C2",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "588abe20-ed93-4022-8103-945bddb500a6"
+              ],
+              "identity": [
+                "C2",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C8",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "5964ccb2-9a1e-4111-8967-f4997ed58397"
+              ],
+              "identity": [
+                "C8",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "Q5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "5b069376-8b69-4feb-a759-0196cc00a426"
+              ],
+              "identity": [
+                "Q5",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D3",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "5cedc4bc-0e96-4168-9e1a-e27cee3895d0"
+              ],
+              "identity": [
+                "D3",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R7",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "6207e4be-7d01-4b03-99e1-0a21726b49f8"
+              ],
+              "identity": [
+                "R7",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "Q1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "62c074b8-0473-429d-b412-e0f9d977fb5e"
+              ],
+              "identity": [
+                "Q1",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "R4",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "64cfa509-0785-4a03-b49d-544a2b816836"
+              ],
+              "identity": [
+                "R4",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP9",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [],
+              "identity": [
+                "TP9",
+                "V_mppt_i",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "Q6",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "67211a0c-4c19-4c5c-bba8-0a258c52c1e7"
+              ],
+              "identity": [
+                "Q6",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "C10",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "6b3a17af-8294-4d06-8e8c-8ee4e064bcb0"
+              ],
+              "identity": [
+                "C10",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "D5",
+              "legacy_value": "C151442",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "7034919e-ecdc-4c78-acd1-ac7211f14573"
+              ],
+              "identity": [
+                "D5",
+                "1N5711WS-7-F",
+                "D_SOD-323",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R5",
+              "legacy_value": "C23153",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "73c83474-0e71-4af2-a2d2-2e646d7e30ee"
+              ],
+              "identity": [
+                "R5",
+                "39k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R3",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "78b26491-9f12-4883-8c1d-0500a1d12a0a"
+              ],
+              "identity": [
+                "R3",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "IC5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "78c0fabc-5324-4cfe-9210-a5aa5bd2f6d3"
+              ],
+              "identity": [
+                "IC5",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D4",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "85bd0257-2e44-404c-9643-3fa159af7010"
+              ],
+              "identity": [
+                "D4",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "85c029b9-9864-4ab0-ae3c-ecf0c60aa4c2"
+              ],
+              "identity": [
+                "TP4",
+                "Voltage Level",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "R10",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "89770e57-7ee5-4cf4-9cd6-8754f4faeb83"
+              ],
+              "identity": [
+                "R10",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP8",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "669ece00-f539-4deb-8441-1958b6b9fcd9"
+              ],
+              "identity": [
+                "TP8",
+                "V_mppt_o",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "R11",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "8f6de896-34b8-4b2e-8c98-a4b56cd8660a"
+              ],
+              "identity": [
+                "R11",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "D2",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "8faca3dc-eea5-4757-9220-c573b254366c"
+              ],
+              "identity": [
+                "D2",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J6",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "9387b34b-c6ec-4b97-ab55-f7d252dcb236"
+              ],
+              "identity": [
+                "J6",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R8",
+              "legacy_value": "C17900",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "9602e5ee-3b34-42d7-94a1-2f1e24ddcdc0"
+              ],
+              "identity": [
+                "R8",
+                "100K",
+                "R_1206_3216Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "970bf161-9ad7-4bde-b442-f23c7ee61371"
+              ],
+              "identity": [
+                "TP5",
+                "UNREG",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J10",
+              "legacy_value": "C594232",
+              "native_value": "C594232",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "97d9645f-6214-4e33-9992-e39b69ccc11d"
+              ],
+              "identity": [
+                "J10",
+                "Conn_01x04",
+                "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C6",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "98510a49-7a41-411c-9877-50cdeced3bac"
+              ],
+              "identity": [
+                "C6",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "IC3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "a658b0c0-3dd9-4a5c-8657-7d1abeae931e"
+              ],
+              "identity": [
+                "IC3",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "a7b5d248-1eef-412b-88e5-e19f475b9e64"
+              ],
+              "identity": [
+                "J3",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "IC4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "aae62f5c-e731-49ae-8f53-21b316fc8cda"
+              ],
+              "identity": [
+                "IC4",
+                "LTC7004IMSE#WTRPBF",
+                "MSE_05-08-1664_ADI",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "b0623253-aa59-48c5-af51-b3e5757ce958"
+              ],
+              "identity": [
+                "J1",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "Q3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "b6979dce-ea89-4203-96d0-0a4889c61831"
+              ],
+              "identity": [
+                "Q3",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C25600",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "b8976bde-53ae-4af5-8dd4-a815ec7239dd"
+              ],
+              "identity": [
+                "R1",
+                "47k",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J4",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "bdfc324b-a132-4bdb-a979-584b3ac13d8e"
+              ],
+              "identity": [
+                "J4",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C7",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "c1f8ca9d-e37a-4052-87b4-7225ec9341eb"
+              ],
+              "identity": [
+                "C7",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C5",
+              "legacy_value": "C1710",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cb0e7fc4-0ea7-44d9-ba0b-459824450c09"
+              ],
+              "identity": [
+                "C5",
+                "10nF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "C46523",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cb2fc079-78c6-4735-bd52-3654ff81c431"
+              ],
+              "identity": [
+                "D1",
+                "MMBD914LT1G",
+                "SOT-23_ONS",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "Q7",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "ceef5cc4-3d50-44c4-bbbd-4fb3ff500962"
+              ],
+              "identity": [
+                "Q7",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D6",
+              "legacy_value": "C151442",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "cf2f970d-3a63-4693-90fa-989730e46d6d"
+              ],
+              "identity": [
+                "D6",
+                "1N5711WS-7-F",
+                "D_SOD-323",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J7",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "e0cd4d4e-ba24-40db-8d98-44daca74b41d"
+              ],
+              "identity": [
+                "J7",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J8",
+              "legacy_value": "C506665",
+              "native_value": "",
+              "status": "accounted",
+              "disposition": "explicit_clear",
+              "component_ids": [
+                "e16a980d-ed89-43f5-b822-46f1a53167bd"
+              ],
+              "identity": [
+                "J8",
+                "INHIBIT_P2",
+                "Hirose_DF11-4DP-2DSA_2x02_P2.00mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C3",
+              "legacy_value": "C98192",
+              "native_value": "C98192",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "e525d38e-46ec-470c-94de-ebe4d8a128e4"
+              ],
+              "identity": [
+                "C3",
+                "4.7uF",
+                "C_0805_2012Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "TP7",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "89c92b38-3fd6-4697-a557-b0b28f1abd04"
+              ],
+              "identity": [
+                "TP7",
+                "VSS",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "C1",
+              "legacy_value": "C1591",
+              "native_value": "C1591",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "edf8638e-d93b-474b-a962-ae1d422c5c43"
+              ],
+              "identity": [
+                "C1",
+                "100nF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "Q2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "faee8f05-fd85-4f3b-8443-671bbd7f864e"
+              ],
+              "identity": [
+                "Q2",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "Q4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "fbc50911-bb2c-4351-8652-bfd1a307b588"
+              ],
+              "identity": [
+                "Q4",
+                "SUD23N06-31-GE3",
+                "TO-252-2",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "007b1e44-627a-4888-b67f-6bc21acf5fd9"
+              ],
+              "identity": [
+                "H4",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "1d786c9e-99da-4fbc-aac3-03415eb1410d"
+              ],
+              "identity": [
+                "H1",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "51662233-ed31-4e84-8538-fd96b3c1ce21"
+              ],
+              "identity": [
+                "H3",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "978d32ce-9438-41d4-8ce2-2fbf21d4d7a3"
+              ],
+              "identity": [
+                "H2",
+                "MountingHole_Pad",
+                "MountingHole_3.2mm_M3_DIN965_Pad_TopOnly",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "G***",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "0e2d5f94-0d82-4210-8d7e-c4058fd07c94",
+                "66551bc5-3bbd-4081-a2d8-1fe9ce00f215",
+                "88d14d16-ccff-4f1f-92d1-3e19287a90a1",
+                "9695d590-23c5-49d2-b700-d4064b8f1854",
+                "b09b62c2-3135-4a24-b623-846e0d9b0d51",
+                "cca2b738-db6e-4100-b197-e7e47d8d03ed",
+                "db99be61-b1cf-46df-a4b1-b7f59f97e1c6",
+                "cbde448b-9b8e-4d04-9e85-fd99573bf3f5"
+              ],
+              "identity": [
+                "G***",
+                "LOGO",
+                "LOGO",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "GSE",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [],
+              "identity": [
+                "GSE",
+                "GSE",
+                "TestPoint_THTPad_D1.0mm_Drill0.5mm",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            }
+          ]
+        }
+      ],
+      "override_messages": [
+        "CADENCE Inhibit System Test Board.kicad_pcb: R9 [0991ec3a-0823-46f9-be4c-1aeb39773409]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C9 [09cba635-3dfa-4401-ac3a-d99347375aef]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J5 [1c8f45ff-de03-4c7c-bfbc-b5fb687b9627]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J9 [223b85f5-6b63-4064-8757-7cea5fed0221]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R2 [29a697d1-e05b-4ff8-a3b6-cb01e9ad2f1a]: legacy C25600 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J2 [38f1868a-aa4a-4e84-bfb6-72c0a5b11ffb]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C4 [3b76e836-43e1-4366-a652-17de570c0889]: legacy C98192 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: U1 [42ce4de1-7f23-40ff-838d-2960110a4f4e]: legacy C461590 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: U2 [433d8f24-4f44-401f-a476-a3a48392b4b6]: legacy C461590 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C2 [588abe20-ed93-4022-8103-945bddb500a6]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C8 [5964ccb2-9a1e-4111-8967-f4997ed58397]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D3 [5cedc4bc-0e96-4168-9e1a-e27cee3895d0]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R7 [6207e4be-7d01-4b03-99e1-0a21726b49f8]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R4 [64cfa509-0785-4a03-b49d-544a2b816836]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C10 [6b3a17af-8294-4d06-8e8c-8ee4e064bcb0]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D5 [7034919e-ecdc-4c78-acd1-ac7211f14573]: legacy C151442 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R5 [73c83474-0e71-4af2-a2d2-2e646d7e30ee]: legacy C23153 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R3 [78b26491-9f12-4883-8c1d-0500a1d12a0a]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D4 [85bd0257-2e44-404c-9643-3fa159af7010]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R10 [89770e57-7ee5-4cf4-9cd6-8754f4faeb83]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R11 [8f6de896-34b8-4b2e-8c98-a4b56cd8660a]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D2 [8faca3dc-eea5-4757-9220-c573b254366c]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J6 [9387b34b-c6ec-4b97-ab55-f7d252dcb236]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R8 [9602e5ee-3b34-42d7-94a1-2f1e24ddcdc0]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C6 [98510a49-7a41-411c-9877-50cdeced3bac]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J3 [a7b5d248-1eef-412b-88e5-e19f475b9e64]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J1 [b0623253-aa59-48c5-af51-b3e5757ce958]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R1 [b8976bde-53ae-4af5-8dd4-a815ec7239dd]: legacy C25600 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J4 [bdfc324b-a132-4bdb-a979-584b3ac13d8e]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C7 [c1f8ca9d-e37a-4052-87b4-7225ec9341eb]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C5 [cb0e7fc4-0ea7-44d9-ba0b-459824450c09]: legacy C1710 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D1 [cb2fc079-78c6-4735-bd52-3654ff81c431]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D6 [cf2f970d-3a63-4693-90fa-989730e46d6d]: legacy C151442 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J7 [e0cd4d4e-ba24-40db-8d98-44daca74b41d]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J8 [e16a980d-ed89-43f5-b822-46f1a53167bd]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C3 [e525d38e-46ec-470c-94de-ebe4d8a128e4]: legacy C98192 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C1 [edf8638e-d93b-474b-a962-ae1d422c5c43]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence."
+      ],
+      "known_override_messages": [
+        "CADENCE Inhibit System Test Board.kicad_pcb: R9 [0991ec3a-0823-46f9-be4c-1aeb39773409]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C9 [09cba635-3dfa-4401-ac3a-d99347375aef]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J5 [1c8f45ff-de03-4c7c-bfbc-b5fb687b9627]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J9 [223b85f5-6b63-4064-8757-7cea5fed0221]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R2 [29a697d1-e05b-4ff8-a3b6-cb01e9ad2f1a]: legacy C25600 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J2 [38f1868a-aa4a-4e84-bfb6-72c0a5b11ffb]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C4 [3b76e836-43e1-4366-a652-17de570c0889]: legacy C98192 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: U1 [42ce4de1-7f23-40ff-838d-2960110a4f4e]: legacy C461590 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: U2 [433d8f24-4f44-401f-a476-a3a48392b4b6]: legacy C461590 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C2 [588abe20-ed93-4022-8103-945bddb500a6]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C8 [5964ccb2-9a1e-4111-8967-f4997ed58397]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D3 [5cedc4bc-0e96-4168-9e1a-e27cee3895d0]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R7 [6207e4be-7d01-4b03-99e1-0a21726b49f8]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R4 [64cfa509-0785-4a03-b49d-544a2b816836]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C10 [6b3a17af-8294-4d06-8e8c-8ee4e064bcb0]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D5 [7034919e-ecdc-4c78-acd1-ac7211f14573]: legacy C151442 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R5 [73c83474-0e71-4af2-a2d2-2e646d7e30ee]: legacy C23153 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R3 [78b26491-9f12-4883-8c1d-0500a1d12a0a]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D4 [85bd0257-2e44-404c-9643-3fa159af7010]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R10 [89770e57-7ee5-4cf4-9cd6-8754f4faeb83]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R11 [8f6de896-34b8-4b2e-8c98-a4b56cd8660a]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D2 [8faca3dc-eea5-4757-9220-c573b254366c]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J6 [9387b34b-c6ec-4b97-ab55-f7d252dcb236]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R8 [9602e5ee-3b34-42d7-94a1-2f1e24ddcdc0]: legacy C17900 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C6 [98510a49-7a41-411c-9877-50cdeced3bac]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J3 [a7b5d248-1eef-412b-88e5-e19f475b9e64]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J1 [b0623253-aa59-48c5-af51-b3e5757ce958]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: R1 [b8976bde-53ae-4af5-8dd4-a815ec7239dd]: legacy C25600 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J4 [bdfc324b-a132-4bdb-a979-584b3ac13d8e]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C7 [c1f8ca9d-e37a-4052-87b4-7225ec9341eb]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C5 [cb0e7fc4-0ea7-44d9-ba0b-459824450c09]: legacy C1710 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D1 [cb2fc079-78c6-4735-bd52-3654ff81c431]: legacy C46523 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: D6 [cf2f970d-3a63-4693-90fa-989730e46d6d]: legacy C151442 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J7 [e0cd4d4e-ba24-40db-8d98-44daca74b41d]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: J8 [e16a980d-ed89-43f5-b822-46f1a53167bd]: legacy C506665 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C3 [e525d38e-46ec-470c-94de-ebe4d8a128e4]: legacy C98192 was superseded by an explicitly empty native field; explicit native assignment takes precedence.",
+        "CADENCE Inhibit System Test Board.kicad_pcb: C1 [edf8638e-d93b-474b-a962-ae1d422c5c43]: legacy C1591 was superseded by an explicitly empty native field; explicit native assignment takes precedence."
+      ],
+      "retention_notices": {
+        "CADENCE Inhibit System Test Board.kicad_pcb": {
+          "current_messages": [],
+          "known_messages": []
+        }
+      },
+      "retired": true
+    }
+  ]
+}
