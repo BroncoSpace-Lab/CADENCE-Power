@@ -950,7 +950,7 @@
         "uuid": "4ee99911-836b-4752-8a2d-327c8b28dc47"
       }
     ],
-    "used_designators": "H1-4,TP9-20,TP26-30,#PWR45-47,#PWR49-54,#PWR57-62,#PWR64-71,#PWR73-75,#PWR78,#PWR85-88,C31-38,Q2,Q4,CN1-2,R52-59,J3-18,U7",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
