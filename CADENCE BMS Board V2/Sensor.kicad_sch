@@ -33485,8 +33485,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS84")
-		(at 59.69 82.55 90)
-		(mirror x)
+		(at 59.69 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33516,7 +33515,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 61.595 87.63 0)
+			(at 57.785 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33529,7 +33528,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/nds352ap-d.pdf"
-			(at 63.5 87.63 0)
+			(at 55.88 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
