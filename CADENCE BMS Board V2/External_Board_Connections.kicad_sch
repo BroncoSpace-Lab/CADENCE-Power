@@ -906,6 +906,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BMS_Components_JLC:PH-4ARHOS"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PH-4A RHOS"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BMS_Components_JLC:CONN-TH_PH-4A"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/PH-Connectors_PH-4A_C2321.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PH-4A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "BOOMELE(博穆精密)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PH-4A"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2321"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Wire To Board / Wire To Wire Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PH-4ARHOS_0_1"
+				(rectangle
+					(start -6.86 10.16)
+					(end 0.76 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at 6.35 7.62 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 6.35 2.54 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 6.35 -2.54 180)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 6.35 -7.62 180)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
@@ -3966,8 +4156,8 @@
 		(uuid "728f49bd-6df5-4c6b-a8db-3878c56db2d5")
 	)
 	(rectangle
-		(start 289.052 89.154)
-		(end 328.93 108.458)
+		(start 293.37 89.154)
+		(end 334.645 113.03)
 		(stroke
 			(width 0)
 			(type default)
@@ -4212,7 +4402,7 @@
 	)
 	(text "Indvidual Cell Connections"
 		(exclude_from_sim no)
-		(at 310.642 86.36 0)
+		(at 313.182 86.614 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -9896,7 +10086,7 @@
 	)
 	(global_label "Cell 3+"
 		(shape input)
-		(at 304.8 100.33 180)
+		(at 307.34 97.79 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9906,7 +10096,7 @@
 		)
 		(uuid "84650114-dc0a-4410-ad33-5c46a8c40c73")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 294.3763 100.33 0)
+			(at 296.9163 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10064,7 +10254,7 @@
 	)
 	(global_label "Cell 1+"
 		(shape input)
-		(at 304.8 95.25 180)
+		(at 307.34 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10074,7 +10264,7 @@
 		)
 		(uuid "abaceace-d556-42ad-a0b7-015239944a18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 294.3763 95.25 0)
+			(at 296.9163 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,7 +10422,7 @@
 	)
 	(global_label "Cell 3-"
 		(shape input)
-		(at 304.8 102.87 180)
+		(at 307.34 92.71 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10242,7 +10432,7 @@
 		)
 		(uuid "d1a655ea-c79e-4085-9811-15e795b13002")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 294.3763 102.87 0)
+			(at 296.9163 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10328,7 +10518,7 @@
 	)
 	(global_label "Cell 2+"
 		(shape input)
-		(at 304.8 97.79 180)
+		(at 307.34 102.87 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10338,7 +10528,7 @@
 		)
 		(uuid "db9cc431-c27a-4492-b0f7-689e6978dfe4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 294.3763 97.79 0)
+			(at 296.9163 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11966,127 +12156,6 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
 					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 309.88 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32ff1964-771f-41bf-9dc0-651ce61393c7")
-		(property "Reference" "J14"
-			(at 312.42 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 312.42 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "JST_4Pin_CON:LC04T"
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" ""
-			(at 309.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "d439405b-bdba-447d-a03b-476566c5f0dc")
-		)
-		(pin "4"
-			(uuid "d20f1485-9cfb-4f13-b329-7ad2ce61a33f")
-		)
-		(pin "1"
-			(uuid "b8615af0-fd2b-40e6-b806-5300bb494f89")
-		)
-		(pin "2"
-			(uuid "6abed8d0-4451-4296-b69f-37b6b04de3c2")
-		)
-		(instances
-			(project "BMS V2"
-				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
-					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -15597,6 +15666,127 @@
 			(project "BMS V2"
 				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
 					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BMS_Components_JLC:PH-4ARHOS")
+		(at 313.69 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b626359b-8412-4673-be43-59010127c205")
+		(property "Reference" "CN3"
+			(at 321.31 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PH-4A RHOS"
+			(at 321.31 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "BMS_Components_JLC:CONN-TH_PH-4A"
+			(at 313.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/PH-Connectors_PH-4A_C2321.html"
+			(at 313.69 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PH-4A"
+			(at 313.69 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOOMELE(博穆精密)"
+			(at 313.69 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PH-4A"
+			(at 313.69 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2321"
+			(at 313.69 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec161168-1444-4855-8f49-8ab6341c2afb")
+		)
+		(pin "3"
+			(uuid "20cebef2-8456-4466-9f7e-8af50fb6537f")
+		)
+		(pin "4"
+			(uuid "9c788226-6beb-4adc-90b5-b511cffb09d5")
+		)
+		(pin "1"
+			(uuid "7da1c566-3543-4d33-aded-957871773b8c")
+		)
+		(instances
+			(project "BMS V2"
+				(path "/4ee99911-836b-4752-8a2d-327c8b28dc47/420608bc-a1a4-412d-a20e-6570cff27a90"
+					(reference "CN3")
 					(unit 1)
 				)
 			)
